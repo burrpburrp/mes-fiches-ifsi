@@ -41,14 +41,16 @@ Lorsqu'une personne dépendante à l'alcool arrête de boire, son corps réagit 
 - Le sevrage perturbe le système nerveux autonome, ce qui provoque des signes neurovégétatifs : la tachycardie, l'hypertension artérielle, des  sueurs profuses et des tremblements, surtout au niveau des mains.  
 - Des troubles digestifs apparaissent pendant le sevrage. Le patient a des nausées, des vomissements et de la diarrhée. Il perd l'appétit, c'est l'anorexie.  
 Le sevrage alcoolique peut entraîner des complications sérieuses. Le risque est maximum dans les 48 premières heures après l'arrêt de l'alcool.
--  L'alcool a un effet dépresseur qui diminue l'excitabilité des neurones. À l'arrêt de l'alcool, cette excitabilité remonte fortement, comme un couvercle retiré d'une marmite qui déborde, ce qui déclenche une crise convulsive. Ce sont des crises tonico-cloniques généralisées. Le patient perd connaissance, son corps se raidit, puis des secousses agitent ses membres.  Ces convulsions sont dues uniquement au manque d'alcool et non à une épilepsie. Il n'y a pas d'instauration de traitement anti-comitial au long cours.  
+-  L'alcool a un effet dépresseur qui diminue l'excitabilité des neurones. À l'arrêt de l'alcool, cette excitabilité remonte fortement, ce qui déclenche une crise convulsive. Ces convulsions sont dues uniquement au manque d'alcool et non à une épilepsie. Il n'y a pas d'instauration de traitement anti-comitial au long cours.  
 - Le *delirium tremens* associe les signes classiques du sevrage (une hypertension, une tachycardie) exacerbés à une agitation sous tendu par des hallucinations (surtout visuelles : zoopsie, vécu de scène d’agression).
 -  Chez un consommateur quotidien, l'arrêt de l'alcool est encore plus dangereux que la poursuite de la consommation. L'alcool est la seule substance dont le sevrage peut provoquer la mort. Il ne faut jamais arrêter seul sans encadrement médical, et une prise en charge à l'hôpital est préférable. 
-Le sevrage alcoolique doit être encadré médicalement. Le traitement repose sur l'hydratation, une supplémentation en vitamine B1 pour prévenir l'encéphalopathie, et l'administration d'une benzodiazépine à demi-vie longue (Diazépam) afin de réduire ou de supprimer les signes de sevrage. Après le sevrage, il convient d'orienter le patient vers des groupes d'entraide mutuelle comme les Alcooliques anonymes, et de prendre en charge les conséquences sociales et professionnelles de l'addiction.
+Le sevrage alcoolique doit être encadré médicalement. Le traitement repose sur l'hydratation, une supplémentation en vitamine B1 pour prévenir l'encéphalopathie, et l'administration d'une benzodiazépine à demi-vie longue (Diazépam) afin de réduire ou de supprimer les signes de sevrage. 
+Après le sevrage, il convient d'orienter le patient vers des groupes d'entraide mutuelle comme les Alcooliques anonymes, et de prendre en charge les conséquences sociales et professionnelles de l'addiction.
 Lors d'un sevrage d'alcool, il faut veiller à ne pas remplacer l'addiction à l'alcool par une addiction aux benzodiazépines. 
 ## Addiction aux benzodiazépines
-Les benzodiazépines agissent sur le cerveau de la même manière que l'alcool en diminuant l'excitabilité neuronale via le GABA. Elles provoquent les mêmes signes de sevrage et se sèvrent de la même façon, en diminuant progressivement les doses avec une benzodiazépine à demi-vie longue.  
-Contrairement à l'alcool qui abîme tout le corps, les benzodiazépines sont beaucoup moins toxiques sur le plan physique et entraînent surtout des troubles cognitifs. Elles posent néanmoins de sérieux problèmes d'addiction en France en raison de prescriptions excessives. Les règles de prescription limitent normalement leur durée à quatre semaines maximum pour les troubles du sommeil et à un mois maximum pour l'anxiété aiguë, sans jamais les associer entre elles.
+Les benzodiazépines agissent sur le cerveau de façon similaire à l'alcool en renforçant l'effet inhibiteur du GABA, ce qui diminue l'excitabilité neuronale. À l'arrêt, elles provoquent des signes de sevrage comparables. Le sevrage des benzodiazépines repose sur une diminution très progressive des doses. 
+Contrairement à l'alcool qui abîme tout le corps, les benzodiazépines sont beaucoup moins toxiques sur le plan physique et entraînent surtout des troubles cognitifs. 
+Les benzodiazépines ont deux indications : les troubles du sommeil et l'anxiété aiguë. Pour un trouble du sommeil, on utilise un traitement hypnotique pendant 4 semaines maximum. Pour une anxiété aiguë, on utilise un traitement anxiolytique pendant 12 semaines maximum. Il ne faut pas associer deux benzodiazépines anxiolytiques ni deux benzodiazépines hypnotiques. 
 ## Addiction au tabac
 Le tabac est très répandu et concerne 24 % de la population. La consommation commence souvent très jeune et un fumeur sur deux devient dépendant à la nicotine.
 Le tabagisme est la première cause de mortalité évitable : il est responsable d'un décès sur 10, toutes causes confondues.
@@ -106,3 +108,58 @@ D'autres troubles proches ne figurent pas dans cette classification. L'addiction
 Les troubles du comportement alimentaire, notamment la boulimie avec ses prises alimentaires massives et rapides, partagent aussi des mécanismes neurophysiologiques avec les addictions. L'IRM fonctionnelle montre que les zones cérébrales activées sont presque les mêmes que lors d'un *craving* et d'une prise de substance.
 Il n'existe pas de médicament disponible pour traiter les addictions comportementales. La prise en charge repose sur un soutien psychologique et une thérapie cognitive et comportementale. 
 Sur le modèle des Alcooliques Anonymes, des associations comme les *Gamblers Anonymous* accompagnent les personnes souffrant de jeu d'argent pathologique.
+
+## QCM
+
+### Concernant le diagnostic et les mécanismes de la dépendance à une substance psychoactive selon la CIM-10, quelles sont les propositions exactes ?
+- [ ] Le diagnostic de dépendance selon la CIM-10 nécessite la présence d'au moins trois manifestations parmi six, dont obligatoirement un signe de dépendance physique comme la tolérance ou le syndrome de sevrage.
+- [x] Le _craving_ correspond à un désir puissant, compulsif et irrésistible de consommer la substance psychoactive.
+- [x] L'abandon progressif des loisirs et des relations sociales s'explique par le fait que la substance court-circuite le circuit de la récompense en apportant une récompense immédiate sans effort, ce qui rend les activités à bénéfice différé inutiles.
+- [ ] La tolérance correspond à une habituation de l'organisme grâce à laquelle une même dose de substance produit des effets de plus en plus marqués au fil du temps.
+- [x] La poursuite de la consommation malgré la survenue de conséquences manifestement nocives sur la santé, la vie familiale ou le travail constitue l'un des critères diagnostiques.
+
+### Dans le cadre du repérage en addictologie, que permet d'évaluer le questionnaire AUDIT-C ?
+- [ ] Le niveau de dépendance physique à la nicotine chez un patient fumeur.
+- [x] Un éventuel mésusage d'alcool, afin de repérer une consommation à risque ou problématique.
+- [ ] La sévérité des manifestations physiques d'un syndrome de sevrage alcoolique.
+- [ ] Le stade de motivation au changement d'un patient qui envisage d'arrêter sa consommation.
+
+### Concernant les caractéristiques cliniques et les risques du coma éthylique, quelles sont les propositions exactes ?
+- [ ] Il se manifeste généralement par un myosis (rétrécissement des pupilles) associé à une agitation psychomotrice intense.
+- [x] Le tableau clinique associe une hypotension artérielle, une hypotonie musculaire et une hypothermie, souvent regroupées sous le terme « hypo-tout ».
+- [x] Il expose le patient à un risque élevé d'inhalation de liquide gastrique ou de vomissements et peut nécessiter une admission en réanimation.
+- [ ] Sur le plan neurovégétatif, il provoque une hypertension artérielle et une hyperthermie liées à une hyperactivité sympathique.
+- [x] Il s'agit d'un coma calme s'accompagnant d'une mydriase (dilatation des pupilles) et pouvant entraîner le décès.
+
+### Concernant les manifestations cliniques du sevrage alcoolique simple, quelles sont les propositions exactes ?
+- [x] Sur le plan neurovégétatif, il se traduit notamment par une tachycardie, une hypertension artérielle, des sueurs profuses et des tremblements prédominant aux mains.
+- [ ] Il associe classiquement des tremblements des mains, des sueurs profuses et une désorientation temporo-spatiale liée à la perturbation du système nerveux autonome.
+- [x] Les troubles digestifs associent des nausées, des vomissements, de la diarrhée ainsi qu'une anorexie (perte d'appétit).
+- [ ] La perturbation du système nerveux autonome entraîne une bradycardie, une hypotension artérielle et une hyperphagie réactionnelle.
+- [x] Sur le plan psychocomportemental, le patient présente une forte anxiété, une irritabilité, une agitation ainsi que des troubles du sommeil à type d'insomnie et de cauchemars.
+
+### Est-il exact qu'une crise convulsive peut survenir lors de l'arrêt de l'alcool chez un patient dépendant ?
+- [ ] Non, car l'alcool est un dépresseur du système nerveux central dont l'arrêt permet simplement un retour progressif à une excitabilité neuronale normale.
+- [ ] Oui, car le manque d'alcool révèle une épilepsie sous-jacente qui impose l'instauration systématique d'un traitement anti-comitial au long cours.
+- [x] Oui, car l'arrêt de l'alcool lève son effet dépresseur et entraîne une forte remontée de l'excitabilité neuronale, liée au sevrage et ne justifiant pas de traitement anti-comitial au long cours.
+- [ ] Non, les crises convulsives surviennent exclusivement lors d'une intoxication alcoolique aiguë massive et jamais lors du sevrage.
+
+### Sur quels éléments repose le traitement médicamenteux d'un syndrome de sevrage alcoolique encadré médicalement ?
+- [x] Sur une hydratation, une supplémentation en vitamine B1 et l'administration d'une benzodiazépine à demi-vie longue.
+- [ ] Sur l'instauration d'un traitement substitutif par méthadone ou buprénorphine, associée à une restriction hydrique pour prévenir l'œdème cérébral.
+- [ ] Sur la prescription d'un traitement anti-comitial au long cours et d'une supplémentation en vitamine B12.
+- [ ] Sur l'administration en première intention d'un neuroleptique sédatif comme la cyamémazine, associé à de l'hydroxyzine.
+
+### Comment se manifeste cliniquement le _delirium tremens_ ?
+- [ ] Par une agitation sous-tendue par des hallucinations visuelles (zoopsie, scène d'agression), associée à une hypotension artérielle et à une bradycardie.
+- [x] Par une exacerbation des signes classiques du sevrage (hypertension artérielle, tachycardie) associée à une agitation sous-tendue par des hallucinations, surtout visuelles (zoopsie, vécu de scène d'agression).
+- [ ] Par un délire de persécution structuré et des hallucinations principalement acoustico-verbales.
+- [ ] Par une prostration calme accompagnée d'une hypotonie musculaire, d'une hypotension artérielle et d'une hypothermie liées à la dépression du système nerveux central.
+
+### Concernant le mécanisme d'action et le sevrage des benzodiazépines, quelle est la proposition exacte ?
+- [ ] Comme elles sont nettement moins toxiques sur le plan organique que l'alcool, leur arrêt n'entraîne qu'une dépendance psychologique sans syndrome de sevrage physique ni signes neurovégétatifs.
+- [x] Elles renforcent l'effet inhibiteur du GABA dans le cerveau, ce qui diminue l'excitabilité neuronale de façon similaire à l'alcool et provoque des signes de sevrage comparables à l'arrêt.
+- [ ] L'arrêt d'un traitement prolongé provoque un syndrome de manque comparable à celui des opiacés, dominé par des douleurs musculaires diffuses, un larmoiement et une rhinorrhée.
+- [ ] L'arrêt brutal déclenche surtout un syndrome d'épuisement marqué par une hypersomnie, une fatigue intense et un ralentissement psychomoteur, à l'image du sevrage des psychostimulants.
+
+
