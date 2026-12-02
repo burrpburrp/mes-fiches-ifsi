@@ -110,13 +110,9 @@ Le GHB (acide gamma-hydroxybutyrique) est un dépresseur du système nerveux cen
 La kétamine est un médicament utilisé en anesthésie, ainsi qu'en psychiatrie à faible dose pour traiter la dépression. Dans son usage détourné, cette substance, parfois appelée « vitamine K », se présente sous la forme d'une poudre blanche qui se sniffe, comme la cocaïne. Elle entraîne un effet sédatif associé à une dissociation (déréalisation et dépersonnalisation) : la personne a l'impression de ne plus être dans son corps et d'être détachée d'elle-même. Une dose trop forte provoque un *K-hole*, un état de dissociation accompagné d'hallucinations qui peut conduire à un *bad trip*.
 ## Addictions comportementales
 La limite des addictions comportementales est difficile à définir, car tout le monde répète certains comportements pour obtenir du plaisir. On parle véritablement d'addiction lorsque des conséquences négatives apparaissent et que la personne continue malgré tout. Les addictions comportementales sont souvent liées à une dépendance à des substances intrinsèques, c'est-à-dire sécrétées par le corps lui-même.
-La CIM (Classification internationale des maladies) répertorie cinq addictions comportementales. 
+La CIM-11 (Classification internationale des maladies) répertorie 2 addictions comportementales. 
 - Le jeu d'argent pathologique. 
 - Le trouble du jeu vidéo. 
-- L'addiction sexuelle. 
-- Les achats compulsifs. 
-- L'addiction à l'exercice physique est liée aux endorphines libérées après l'effort. Certaines personnes courent par exemple 50 kilomètres par jour sans pouvoir s'arrêter, même lorsque le corps ne suit plus et qu'apparaissent des blessures ou des fractures de fatigue.
-D'autres troubles proches ne figurent pas dans cette classification. L'addiction à la douleur pousse certaines personnes à se scarifier ou à se faire mal. Lors d'une douleur, le corps sécrète des endorphines, qui sont ses propres antalgiques et procurent un effet apaisant. 
 Les troubles du comportement alimentaire, notamment la boulimie avec ses prises alimentaires massives et rapides, partagent aussi des mécanismes neurophysiologiques avec les addictions. L'IRM fonctionnelle montre que les zones cérébrales activées sont presque les mêmes que lors d'un *craving* et d'une prise de substance.
 Il n'existe pas de médicament disponible pour traiter les addictions comportementales. La prise en charge repose sur un soutien psychologique et une thérapie cognitive et comportementale. 
 Sur le modèle des Alcooliques Anonymes, des associations comme les *Gamblers Anonymous* accompagnent les personnes souffrant de jeu d'argent pathologique.
@@ -203,8 +199,5 @@ Sur le modèle des Alcooliques Anonymes, des associations comme les *Gamblers An
 ### Il existe des traitements de substitution pour la dépendance aux opioïdes.
 - [x] Vrai,  la méthadone et la buprénorphine.
 - [ ] Faux.
-
-### 
-- [ ] 
 
 
