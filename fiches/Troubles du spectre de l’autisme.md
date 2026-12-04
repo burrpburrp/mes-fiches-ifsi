@@ -141,4 +141,17 @@ L'autisme n'empêche pas d'avoir des maladies courantes, mais il complique le di
 Les personnes autistes ressentent aussi les sensations physiques différemment. On a longtemps cru que les personnes avec un autisme sévère ne sentaient pas la douleur. C'est faux. Elles ont mal comme tout le monde. Mais elles expriment leur douleur autrement.
 Chez une personne autiste, une douleur physique s'exprime souvent par des troubles du comportement. Des patients sont parfois hospitalisés en psychiatrie pour des troubles du comportement alors qu'ils souffrent d'une otite ou d'un abcès dentaire non dépistés. Le danger est de traiter uniquement le comportement avec des neuroleptiques. Ces médicaments peuvent réduire les troubles du comportement, mais ils masquent la douleur sans soigner la cause physique. Il faut toujours rechercher un problème somatique devant un trouble du comportement.
 Il faut aussi rechercher activement les effets secondaires des médicaments. Par exemple, les neuroleptiques provoquent souvent une constipation. Les patients qui ne parlent pas ne peuvent pas le signaler. L'inconfort digestif aggrave les troubles du comportement, ce qui pousse à donner davantage de médicaments et entretient le problème.  
- 
+
+## QCM
+### Parmi les affirmations suivantes concernant l'épidémiologie des troubles du spectre de l'autisme en France, laquelle est exacte ?
+- [x] La prévalence des TSA est estimée à environ 1 % de la population générale.
+- [ ] La prévalence des TSA concerne environ 10 % de la population générale.
+- [x] Le sex-ratio des TSA est de 4 garçons pour 1 fille (4:1).
+- [ ] Le sex-ratio des TSA est de 4 filles pour 1 garçon (4:1).
+- [ ] Les TSA touchent de manière égale les garçons et les filles (sex-ratio de 1:1).
+
+### Parmi les propositions suivantes concernant la définition actuelle des troubles du spectre de l'autisme, lesquelles sont exactes ?
+- [x] Elle associe un déficit persistant de la communication et des interactions sociales à un caractère restreint et répétitif des comportements et des intérêts.
+- [ ] Le diagnostic de TSA repose sur la présence soit d'un déficit persistant de la communication et des interactions sociales, soit d'un caractère restreint et répétitif des comportements.
+- [ ] La définition actuelle des TSA inclut systématiquement un retard de langage ou une déficience intellectuelle comme critère indispensable au diagnostic.
+- [ ] Dans la définition actuelle, l'intolérance au changement décrite historiquement correspond au déficit persistant de la communication et des interactions sociales.
