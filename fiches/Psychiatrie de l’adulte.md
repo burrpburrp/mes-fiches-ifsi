@@ -45,8 +45,7 @@ Pendant la phase de manie, le tableau s'inverse. Le patient montre une euphorie 
 Dans les deux phases, des symptômes délirants peuvent apparaître ou non. Ils sont soit congruents à l’humeur (en accord avec l'état émotionnel, comme des idées de ruine dans la dépression ou de grandeur dans la manie), soit non congruents à l’humeur.
 La manie présente plusieurs formes cliniques. Dans la manie délirante, le délire est stable et le patient y adhère totalement. Ce délire est différent des idées imaginatives habituelles du maniaque, qui changent vite (idées labiles). La fureur maniaque est une urgence psychiatrique. Elle se caractérise par une agitation agressive et violente. L’hypomanie est une forme atténuée de manie. Elle entraîne un accroissement des performances et une créativité inhabituelle. Les états mixtes se caractérisent par une labilité thymique et la coexistence d’éléments maniaques et dépressifs dans le même accès.
 Selon le Manuel diagnostique et statistique des troubles mentaux (DSM-IV), un épisode maniaque est une période nettement délimitée durant laquelle l'humeur est élevée de façon anormale. Cet état persiste pendant au moins une semaine.
-On distingue trois formes cliniques selon l'intensité des épisodes. Le trouble bipolaire de type I (TB I) associe des épisodes dépressifs importants et au moins un épisode maniaque très fort. Le trouble bipolaire de type II (TB II) associe des épisodes dépressifs importants et des épisodes d'hypomanie (une forme atténuée de manie), sans jamais d'épisode maniaque fort.
-La cyclothymie est une forme moins intense mais fréquente du trouble bipolaire. L'humeur change souvent, avec une alternance répétée de petits épisodes dépressifs et de petits épisodes d'hypomanie.
+On distingue trois formes cliniques selon l'intensité des épisodes. Le trouble bipolaire de type I (TB I) associe des épisodes dépressifs importants et au moins un épisode maniaque très fort. Le trouble bipolaire de type II (TB II) associe des épisodes dépressifs importants et des épisodes d'hypomanie (une forme atténuée de manie), sans jamais d'épisode maniaque fort. La cyclothymie est une forme moins intense mais fréquente du trouble bipolaire. L'humeur change souvent, avec une alternance répétée de petits épisodes dépressifs et de petits épisodes d'hypomanie.
 Sans traitement, un épisode dépressif unipolaire guérit spontanément en environ 6 mois. Sous antidépresseurs, la rémission complète (la disparition totale des symptômes) arrive en 1 à 2 mois. On parle de guérison quand cette rémission complète dure au moins 6 mois.
 Le risque suicidaire est important. Entre 30 et 35 % des suicides sont dus à des dépressions. Environ 15 % des patients déprimés décèdent par suicide. Le suicide peut être un acte prémédité ou un acte impulsif lors d'un raptus anxieux (une impulsion soudaine et incontrôlable).
 Sans traitement, un accès maniaque guérit spontanément en environ 6 mois. Sous traitement adapté, le délai de guérison est de 1 à 2 mois. La disparition de l’insomnie est un bon critère de guérison.
@@ -99,6 +98,47 @@ Une dernière catégorie regroupe d'autres situations fréquentes en psychiatrie
 - [x] Un épisode dépressif survenant au cours d’une névrose ou d’une psychose est classé parmi les dépressions secondaires.
 - [x] Une dépression déclenchée par l’administration d’un traitement médical ou d’un médicament correspond à une dépression secondaire d’origine iatrogénique.
 - [ ] Une dépression survenant chez un patient atteint d’une pathologie organique reste primaire dès lors que l’épisode est majeur.
+
+### Selon les critères du Manuel diagnostique et statistique des troubles mentaux (DSM-IV), quelle proposition définit correctement un épisode maniaque ?
+- [ ] Une période nettement délimitée d’élévation anormale de l’humeur, persistant pendant au moins quatre jours consécutifs.
+- [ ] Une élévation permanente de l’humeur liée au tempérament habituel du patient, observée depuis au moins une semaine.
+- [x] Une période nettement délimitée durant laquelle l’humeur est élevée de façon anormale, persistant pendant au moins une semaine.
+- [ ] Une période nettement délimitée d’élévation anormale de l’humeur, devant obligatoirement persister pendant au moins deux semaines. 
+
+### Parmi les propositions suivantes concernant les trois formes cliniques du trouble bipolaire, lesquelles sont exactes ?
+- [ ] Le trouble bipolaire de type II (TB II) se caractérise par une atténuation globale de la maladie, associant des épisodes dépressifs légers à des épisodes d’hypomanie.
+- [x] La présence d’un seul épisode maniaque très fort au cours de la vie exclut le diagnostic de trouble bipolaire de type II (TB II) et oriente vers un trouble bipolaire de type I (TB I).
+- [ ] La cyclothymie se traduit par une alternance fréquente entre des épisodes dépressifs importants et de petits épisodes d’hypomanie.
+- [x] Le trouble bipolaire de type II (TB II) associe des épisodes dépressifs importants à des épisodes d’hypomanie, sans jamais comporter d’épisode maniaque fort.
+- [x] La cyclothymie est une forme fréquente et moins intense du trouble bipolaire, marquée par une répétition de petits épisodes dépressifs et de petits épisodes d’hypomanie.
+
+### Parmi les propositions suivantes concernant les délires aigus et chroniques, lesquelles sont exactes ?
+- [x] Le délire aigu dure moins de six mois et correspond à une bouffée délirante aiguë, également appelée épisode psychotique bref.
+- [ ] Le délire chronique, défini par une durée supérieure à six mois, regroupe sous sa forme désorganisée la schizophrénie, les délires paranoïaques et la psychose hallucinatoire chronique.
+- [x] Après une bouffée délirante aiguë, le patient peut guérir, faire une récidive, ou encore évoluer vers un trouble bipolaire ou vers la schizophrénie.
+- [x] Le délire chronique dure plus de six mois et existe sous deux formes : la forme désorganisée, qui correspond à la schizophrénie, et la forme non désorganisée, qui regroupe les délires paranoïaques, la psychose hallucinatoire chronique et la paraphrénie.
+- [ ] La schizophrénie correspond à la forme désorganisée du délire chronique, mais elle ne constitue jamais un mode d’évolution possible après une bouffée délirante aiguë.
+
+### Parmi les propositions suivantes concernant les mécanismes d’un délire lors de son analyse sémiologique, lesquelles sont exactes ?
+- [x] Le mécanisme hallucinatoire correspond à une perception sans objet, tandis que le mécanisme interprétatif est un raisonnement erroné élaboré à partir de faits le plus souvent réels.
+- [ ] Le mécanisme intuitif désigne un raisonnement erroné construit à partir de faits réels qui finit par s’imposer comme une certitude.
+- [x] Le mécanisme intuitif se définit par une idée qui s’impose immédiatement comme une certitude, sans raisonnement logique.
+- [ ] Le mécanisme imaginatif repose sur des perceptions sans objet que le patient organise en constructions logiques.
+- [x] Le mécanisme imaginatif s’appuie sur des fabulations, c’est-à-dire des histoires inventées que le patient adapte à la réalité comme des constructions logiques.
+
+### Quels sont les éléments à rechercher et à évaluer lors de l’analyse sémiologique d’un délire ?
+- [x] Les mécanismes à l’origine du délire (hallucinatoire, interprétatif, intuitif ou imaginatif) ainsi que ses thèmes principaux (comme la persécution ou la grandeur).
+- [ ] Les antécédents familiaux de psychose et la réponse aux traitements antipsychotiques antérieurs, qui constituent des critères sémiologiques directs du délire.
+- [x] Le vécu délirant, c’est-à-dire les émotions ressenties par le patient face à ses idées délirantes, ainsi que son degré d’adhésion au délire.
+- [ ] L’étiologie organique ou toxique du trouble, qui permet de mesurer directement le degré de systématisation du délire.
+- [x] L’organisation ou la systématisation du délire, qui permet d’évaluer son niveau de cohérence interne.
+
+### Parmi les propositions suivantes concernant la bouffée délirante aiguë, lesquelles sont exactes ?
+- [x] Bien que son début soit rapide comme un « coup de tonnerre sur un ciel serein », la bouffée délirante aiguë est souvent précédée de prodromes tels que l’insomnie, l’anxiété ou une prise de toxiques.
+- [ ] Le délire est dit polymorphe car il associe plusieurs mécanismes et plusieurs thèmes, mais l’adhésion du patient reste partielle et fluctuante tout au long de l’épisode.
+- [x] Elle s’accompagne d’une participation thymique avec un vécu délirant intense (angoisse, exaltation ou dépression) et impose de surveiller le risque de geste auto-agressif ou hétéro-agressif à court terme.
+- [ ] À long terme, l’évolution se fait dans la majorité des cas (environ 75 %) vers une pathologie psychiatrique chronique telle que la schizophrénie ou un trouble bipolaire.
+- [x] À long terme, 40 à 50 % des patients obtiennent une rémission complète et définitive, tandis que les autres évoluent soit vers une récidive à distance (25 %), soit vers une autre pathologie (25 %).
 
 ### 
 - [ ] 
