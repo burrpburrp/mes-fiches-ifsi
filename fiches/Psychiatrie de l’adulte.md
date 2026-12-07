@@ -10,8 +10,7 @@ tags: []
 brouillon: false
 source: Pr. Florian FERRERI, APHP-SU, Service de Psychiatrie des Adultes, Hôpital Saint-Antoine
 ---
-La psychiatrie est une discipline médicale qui utilise un système explicatif à plusieurs entrées (plusieurs facteurs expliquent les troubles).
-La biologie supporte et commande la pensée et l'émotion. Quand le fonctionnement biologique du cerveau est perturbé, les pensées et les émotions changent. L'environnement agit aussi sur cette biologie. Les relations affectives, les apprentissages et les événements de la vie modifient directement le fonctionnement du cerveau.
+La psychiatrie est une discipline médicale qui utilise un système explicatif à plusieurs entrées (plusieurs facteurs expliquent les troubles). La biologie supporte et commande la pensée et l'émotion. Quand le fonctionnement biologique du cerveau est perturbé, les pensées et les émotions changent. L'environnement agit aussi sur cette biologie. Les relations affectives, les apprentissages et les événements de la vie modifient directement le fonctionnement du cerveau.
 L’action des médicaments sur le cerveau prouve le rôle de la biologie en psychiatrie. La prise d’amphétamines, de corticoïdes ou d’antihypertenseurs comme la réserpine provoque des modifications prévisibles des pensées et du comportement. Les psychotropes, comme les antidépresseurs et les anxiolytiques, ont une activité thérapeutique scientifiquement prévisible.
 Les pathologies du système nerveux central (SNC), comme la maladie de Parkinson ou la maladie d’Alzheimer, confirment ce lien. Les pensées et les émotions changent selon l’état biologique du cerveau.
 La biologie du système nerveux central gouverne les pensées : leur contenu, leur organisation et leur pertinence. Elle commande aussi les émotions : la stabilité émotionnelle, le plaisir, la tristesse et la colère.
@@ -44,9 +43,7 @@ La bipolarité alterne entre deux phases opposées : la dépression et la manie.
 Pendant la phase de dépression, le patient présente une humeur triste, de l'anxiété et un ralentissement. Ses affects (ses émotions) et son idéation (ses pensées, souvent négatives) sont perturbés. On observe aussi des troubles cognitifs, comme des difficultés de concentration, et des signes somatiques (physiques).
 Pendant la phase de manie, le tableau s'inverse. Le patient montre une euphorie pathologique, une excitation psychique et une excitation motrice. Il présente une hyperactivité, des troubles du comportement et un hyperinvestissement dans des activités hédoniques (recherche excessive de plaisir). Des signes somatiques sont également présents.
 Dans les deux phases, des symptômes délirants peuvent apparaître ou non. Ils sont soit congruents à l’humeur (en accord avec l'état émotionnel, comme des idées de ruine dans la dépression ou de grandeur dans la manie), soit non congruents à l’humeur.
-La manie présente plusieurs formes cliniques. Dans la manie délirante, le délire est stable et le patient y adhère totalement. Ce délire est différent des idées imaginatives habituelles du maniaque, qui changent vite (idées labiles). La fureur maniaque est une urgence psychiatrique. Elle se caractérise par une agitation agressive et violente.
-L’hypomanie est une forme atténuée de manie. Elle entraîne un accroissement des performances et une créativité inhabituelle.
-Les états mixtes se caractérisent par une labilité thymique et la coexistence d’éléments maniaques et dépressifs dans le même accès.
+La manie présente plusieurs formes cliniques. Dans la manie délirante, le délire est stable et le patient y adhère totalement. Ce délire est différent des idées imaginatives habituelles du maniaque, qui changent vite (idées labiles). La fureur maniaque est une urgence psychiatrique. Elle se caractérise par une agitation agressive et violente. L’hypomanie est une forme atténuée de manie. Elle entraîne un accroissement des performances et une créativité inhabituelle. Les états mixtes se caractérisent par une labilité thymique et la coexistence d’éléments maniaques et dépressifs dans le même accès.
 Selon le Manuel diagnostique et statistique des troubles mentaux (DSM-IV), un épisode maniaque est une période nettement délimitée durant laquelle l'humeur est élevée de façon anormale. Cet état persiste pendant au moins une semaine.
 On distingue trois formes cliniques selon l'intensité des épisodes. Le trouble bipolaire de type I (TB I) associe des épisodes dépressifs importants et au moins un épisode maniaque très fort. Le trouble bipolaire de type II (TB II) associe des épisodes dépressifs importants et des épisodes d'hypomanie (une forme atténuée de manie), sans jamais d'épisode maniaque fort.
 La cyclothymie est une forme moins intense mais fréquente du trouble bipolaire. L'humeur change souvent, avec une alternance répétée de petits épisodes dépressifs et de petits épisodes d'hypomanie.
@@ -75,3 +72,33 @@ En psychiatrie adulte, la troisième grande catégorie regroupe les anciennes «
 La névrose hystérique correspond aux troubles somatoformes (des symptômes physiques sans cause médicale) et aux troubles dissociatifs. La névrose traumatique correspond à l'état de stress post-traumatique. La névrose hypochondriaque désigne la peur d'avoir une maladie grave.
 Les autres grandes pathologies de l'adulte sont les addictions, les troubles des conduites alimentaires, les troubles de la grossesse et du post-partum, et les troubles de la personnalité. 
 Une dernière catégorie regroupe d'autres situations fréquentes en psychiatrie : les conduites suicidaires, les troubles du sommeil et le bon usage des psychotropes.
+
+## QCM
+
+### Parmi les propositions suivantes, quels sont les deux grands états cliniques regroupés sous le terme de « troubles de l’humeur » ?
+- [ ] La schizophrénie et la paranoïa.
+- [x] La dépression et la manie.
+- [ ] L’angoisse et la phobie.
+- [ ] La confusion mentale et la démence.
+
+### Quelle proposition distingue correctement le trouble unipolaire des troubles bipolaires ?
+- [ ] Le trouble unipolaire correspond à un épisode dépressif unique dans la vie, alors que la répétition de plusieurs épisodes dépressifs définit les troubles bipolaires.
+- [ ] Le trouble unipolaire désigne soit des épisodes dépressifs répétés, soit des épisodes maniaques répétés, tandis que les troubles bipolaires associent les deux.
+- [x] Le trouble unipolaire correspond à des épisodes de dépression qui se répètent uniquement, alors que les troubles bipolaires associent des épisodes de manie et de dépression.
+- [ ] Le trouble unipolaire correspond à des épisodes dépressifs sans intervalles libres, alors que les troubles bipolaires correspondent à une alternance systématique entre manie et dépression. 
+
+### Parmi les propositions suivantes concernant l’épidémiologie des troubles de l’humeur, laquelle est exacte ?
+- [ ] La dépression unipolaire a une incidence sur la vie entière de 5 % avec un sex-ratio égal, tandis que le trouble bipolaire a une incidence de 2 % avec un sex-ratio de deux femmes pour un homme.
+- [x] La dépression unipolaire a une incidence sur la vie entière de 15 % avec un sex-ratio de deux femmes pour un homme, tandis que le trouble bipolaire a une incidence de 2 % avec un sex-ratio égal.
+- [ ] La dépression unipolaire a une incidence sur la vie entière de 15 % avec un sex-ratio de deux hommes pour une femme, tandis que le trouble bipolaire a une incidence de 5 % avec un sex-ratio égal.
+- [ ] La dépression unipolaire a une incidence sur la vie entière de 15 % avec un sex-ratio de deux femmes pour un homme, tandis que le trouble bipolaire a une incidence de 2 % avec le même sex-ratio de deux femmes pour un homme.
+
+### Parmi les propositions suivantes concernant la classification étiologique des dépressions, lesquelles sont exactes ?
+- [x] L’accès dépressif survenant chez un patient atteint d’un trouble bipolaire appartient aux dépressions primaires.
+- [ ] La dépression primaire correspond uniquement au premier épisode dépressif de la vie, toute récidive étant classée comme secondaire.
+- [x] Un épisode dépressif survenant au cours d’une névrose ou d’une psychose est classé parmi les dépressions secondaires.
+- [x] Une dépression déclenchée par l’administration d’un traitement médical ou d’un médicament correspond à une dépression secondaire d’origine iatrogénique.
+- [ ] Une dépression survenant chez un patient atteint d’une pathologie organique reste primaire dès lors que l’épisode est majeur.
+
+### 
+- [ ] 
