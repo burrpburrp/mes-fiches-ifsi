@@ -171,6 +171,4 @@ Les symptômes anxieux peuvent être isolés ou associés à d'autres entités c
 - [x] Avant de retenir ce diagnostic, il est nécessaire d’écarter une cause organique ou toxique telle qu’une thrombophlébite cérébrale, une rétention placentaire ou une endométrite infectieuse.
 - [ ] Sa prise en charge repose sur un traitement antipsychotique qui permet le plus souvent de maintenir l’allaitement maternel sous surveillance clinique, à l’instar des traitements antidépresseurs.
 - [x] En raison du risque majeur suicidaire et d’infanticide, il est nécessaire d’hospitaliser la patiente en milieu spécialisé et de ne pas la laisser seule avec son bébé.
-
-### 
-- [ ] 
+ 
