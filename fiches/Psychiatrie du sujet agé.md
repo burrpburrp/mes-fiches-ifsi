@@ -115,7 +115,4 @@ Les aménagements socio-environnementaux sont essentiels pour éviter la surméd
 - [x] Une diminution physiologique de la dopamine liée à l’âge rend les sujets âgés plus sensibles aux bloqueurs dopaminergiques, imposant de réduire les posologies pour limiter les effets extrapyramidaux et les chutes.
 - [ ] Une hypersensibilité des récepteurs sérotoninergiques rend les antipsychotiques généralement contre-indiqués chez le sujet âgé, en raison d’un risque élevé d’hyponatrémie sévère et de troubles digestifs dès les faibles doses.
 - [ ] Une augmentation progressive des récepteurs dopaminergiques avec l’âge favorise une tolérance rapide aux bloqueurs dopaminergiques, exposant surtout à une perte d’efficacité thérapeutique et à une agitation paradoxale nocturne.
-
-### 
-- [ ] 
-
+ 
