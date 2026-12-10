@@ -28,12 +28,13 @@ Les personnes anorexiques développent des attitudes particulières face à la n
 La dysmorphophobie est un signe clinique majeur de l'anorexie mentale. C'est un trouble de la perception du corps et un déni de la maigreur. La personne n'a pas une reconnaissance habituelle de la forme de son corps. Même si beaucoup de gens se trouvent trop gros dans la société actuelle, la personne anorexique continue de se voir trop grosse alors qu'elle est vraiment très maigre.
 L'aménorrhée correspond à l'absence de règles. Elle peut être primaire ou secondaire. L'aménorrhée primaire touche les jeunes filles atteintes d'anorexie prépubère, une forme très grave qui démarre avant les premières règles. L'anorexie bloque le développement du corps. Les règles et les caractères sexuels secondaires n'apparaissent pas, et le corps garde l'aspect d'un corps d'enfant sans formes. L'aménorrhée secondaire concerne les personnes qui avaient déjà leurs règles. L'arrêt de l'alimentation dérègle le fonctionnement hormonal et stoppe les règles. L'aménorrhée est l'un des derniers symptômes à apparaître quand la personne cesse de manger. C'est aussi l'un des derniers symptômes à disparaître lors de la reprise alimentaire, car le retour des règles prend du temps.
 Pour poser le diagnostic d'anorexie mentale, les troubles doivent durer depuis au moins 3 mois. 
-On distingue deux grands types d'anorexie mentale. Le premier est le type restrictif, où la personne ne mange jamais. Le deuxième est l'anorexie mentale avec accès hyperphagiques et/ou prise de purgatifs. Dans ce cas, la personne s'empêche de manger, mais elle craque parfois et fait un accès hyperphagique, c'est-à-dire une crise de boulimie, avant de s'arrêter de manger à nouveau. Ce type hyperphagique ressemble beaucoup à la boulimie et peut constituer une étape de sortie de l'anorexie vers la boulimie. Le risque de tentatives de suicide est élevé dans les deux troubles. 
+On distingue deux grands types d'anorexie mentale. Le premier est le type restrictif, où la personne ne mange jamais. Le deuxième est l'anorexie mentale avec accès hyperphagiques et/ou prise de purgatifs. Dans ce cas, la personne s'empêche de manger, mais elle craque parfois et fait un accès hyperphagique, c'est-à-dire une crise de boulimie, avant de s'arrêter de manger à nouveau. Ce type hyperphagique ressemble beaucoup à la boulimie et peut constituer une étape de sortie de l'anorexie vers la boulimie. 
+Le risque de tentatives de suicide est élevé dans les deux troubles. 
 Dans la boulimie, la personne alterne aussi avec des moments de restriction alimentaire pour contrôler son poids. Pour différencier les deux maladies, on utilise l'IMC. En cas de sous-poids, il s'agit d'anorexie. À poids normal, il s'agit de boulimie.
 L'entrée dans la maladie suit souvent un schéma typique. Au départ, une enfant présente un léger surpoids et subit des remarques répétées et blessantes de sa famille. Vers 13 ans, elle décide de changer d'image et commence un régime. Son entourage l'encourage au début. Mais au lieu de s'arrêter à un poids normal, elle se trouve toujours trop grosse et bascule dans l'anorexie. Elle met en place des méthodes restrictives, c'est-à-dire tout ce qui permet de maigrir sans se purger. Elle pratique le jeûne en refusant de manger. Elle développe une hyperactivité physique en faisant du sport en permanence. Elle peut aussi souffrir de potomanie, ce qui consiste à boire beaucoup d'eau pour couper la faim. Elle s'expose parfois au froid l'hiver, en dormant sous un simple drap ou fenêtre ouverte, afin de brûler des calories.
 Tout ce qui relève de la purge est appelé purgatif. Les méthodes purgatives regroupent les laxatifs, les diurétiques et les lavements. Les coupe-faim ne sont pas des purgatifs, ils appartiennent aux méthodes restrictives. 
 Les personnes atteintes d'anorexie restrictive pure n'utilisent pas de purgatifs, car elles ne mangent rien et n'ont rien à purger. Les purgatifs sont utilisés dans l'anorexie de type hyperphagique, après les crises d'hyperphagie. 
-Il existe deux grands moyens de se purger : se faire vomir ou se purger par en bas. Les vomissements représentent le moyen le plus dangereux. Avec le risque suicidaire, les vomissements constituent le danger principal de l'anorexie mentale et de la boulimie. En vomissant, la personne perd des protons (H+), ce qui déséquilibre le potassium dans le sang et peut provoquer un arrêt cardiaque. Face à une personne anorexique, il faut demander si elle se fait vomir. Comme les patientes mentent en permanence, il est nécessaire de réaliser immédiatement un ECG (électrocardiogramme) et un bilan ionique pour évaluer ce danger vital. 
+Il existe deux grands moyens de se purger : se faire vomir ou se purger par en bas. Les vomissements représentent le moyen le plus dangereux. Avec le risque suicidaire, les vomissements constituent le danger principal de l'anorexie mentale et de la boulimie. En vomissant, la personne perd des protons (H+), ce qui déséquilibre le potassium dans le sang et peut provoquer un arrêt cardiaque. Face à une personne anorexique, il faut demander si elle se fait vomir. Comme les patientes mentent en permanence, il est nécessaire de réaliser immédiatement un électrocardiogramme et un bilan ionique pour évaluer ce danger vital. 
 La boulimie présente les mêmes critères que l'anorexie mentale de type hyperphagique et purgatif, mais la personne garde un poids normal sans amaigrissement franc.
 Ne pas manger entraîne plusieurs signes somatiques visibles. Les cheveux deviennent secs et tombent, les ongles sont striés et cassants, et la peau est sèche. On observe aussi une hypertrichose, c'est-à-dire un excès de poils dû à un déséquilibre hormonal. Pour produire suffisamment d'œstrogènes, le corps a besoin d'un minimum de masse grasse : le tissu adipeux contient une enzyme appelée aromatase, qui participe à la fabrication de ces hormones. Chez les hommes obèses, l'excès de graisse augmente les œstrogènes, ce qui donne un peu de poitrine et moins de poils. Chez les jeunes filles qui ne mangent plus, le manque de matière grasse entraîne un manque d'œstrogènes et provoque un excès de poils. 
 L'anorexie cause également des érosions buccales. En cas de vomissements chroniques, les parotides, qui sont les principales glandes salivaires, produisent de la salive en permanence et gonflent. Cette hypertrophie des parotides modifie le visage et donne un « faciès de hamster ».
@@ -43,10 +44,9 @@ Pour évaluer le poids de l'enfant et de l'adolescent, il faut calculer l'IMC , 
 Le contexte psychologique présente souvent des traits communs, même si chaque situation reste différente. L'enfance se déroule sans histoire et sans trouble du développement. Ce sont souvent des enfants modèles et de bons élèves, sans conflit. Ils n'expriment pas leurs besoins ni leurs désaccords et se conforment en permanence aux attentes des adultes. À l'adolescence, cet équilibre craque. L'anorexie est une façon de craquer.
 On observe une dépendance relationnelle aux parents, marquée par une emprise dans les deux sens. Quand l'anorexie apparaît, les conflits se cristallisent autour des repas. D'autres conflits existent ailleurs mais ne sont pas traités, alors tout se concentre sur la nourriture. L'inquiétude permanente de l'entourage renforce ce comportement.
 La maladie entraîne un isolement relationnel avec les pairs. La personne désinvestit les relations amicales, amoureuses et la sexualité. Le plus souvent, la sexualité est totalement effacée. L'anorexie gèle cette question complexe au moment de l'entrée dans l'adolescence. Plus rarement, on observe l'inverse avec une hypersexualité. 
-Face à un trouble des conduites alimentaires, il faut toujours garder en tête la possibilité d'une agression sexuelle dans l'enfance, car cela se retrouve fréquemment et complique l'accès à la sexualité. 
 On observe aussi un hyperinvestissement scolaire, intellectuel et sportif. La personne recherche en permanence la performance, veut être première de la classe et première en sport, sans jamais s'arrêter, jusqu'au jour où elle s'effondre.
-Le déni du trouble et de sa gravité est très fort. Les patientes restent souriantes et semblent en pleine forme alors qu'elles portent une sonde dans le nez et risquent la mort si on la retire. Elles ne se plaignent pas et montrent une réticence aux soins. Au début du régime, la lutte contre la faim procure une euphorie. La perte de poids donne un sentiment de contrôle, de maîtrise et de toute-puissance, qui finit par craquer. 
-La peur de grossir et le besoin de contrôler son apparence corporelle sont au cœur du diagnostic. 
+Le déni du trouble et de sa gravité est très fort. Les patientes restent souriantes et semblent en pleine forme alors qu'elles portent une sonde dans le nez et risquent la mort si on la retire. Elles ne se plaignent pas et montrent une réticence aux soins. 
+Au début du régime, la lutte contre la faim procure une euphorie. La perte de poids donne un sentiment de contrôle, de maîtrise et de toute-puissance, qui finit par craquer. La peur de grossir et le besoin de contrôler son apparence corporelle sont au cœur du diagnostic. 
 L'estime de soi est faible et dépend uniquement du corps.
 Il faut toujours rechercher des troubles psychiatriques associés. Les conduites suicidaires sont très fréquentes. Le risque suicidaire est réel et motive souvent l'hospitalisation, parfois encore plus que l'anorexie elle-même. Les deux problèmes sont traités en même temps. 
 Dans les services spécialisés comme la Maison de Solenn, la prise en charge associe des psychiatres, des pédiatres, des endocrinologues et des nutritionnistes, alors qu'à l'IMM (Institut Mutualiste Montsouris), le suivi repose surtout sur des psychiatres. 
@@ -95,3 +95,66 @@ Face à une telle situation, les conseils habituels des pédiatres, valables pou
 Le diagnostic différentiel de l'anorexie d'inertie est l'anorexie d'opposition. Il s'agit d'une conduite de refus plutôt que d'une réelle perte d'appétit. Ce comportement survient lors d'un changement, comme un sevrage ou un changement de nourrice. L'enfant refuse de manger pendant quelque temps, mais il va s'en remettre. 
 Le mérycisme touche les enfants de 3 mois à 1 an, autant les garçons que les filles. L'enfant régurgite des aliments en cours de digestion qui remontent dans sa bouche. Il les mastique à nouveau, puis les avale ou les crache. Il faut différencier le mérycisme du reflux gastro-œsophagien, car le mérycisme est un acte provoqué par l'enfant. Chez l'adolescent ou l'adulte, ces vomissements volontaires suivis d'une remastication indiquent un trouble psychiatrique sévère.
 Le pica est une tendance durable à manger des substances non comestibles et non nutritives, comme la terre, la craie, le sable, le papier ou la peinture des murs. Ce trouble apparaît entre 1 et 2 ans et dure plus d'un mois. Il ne doit pas correspondre à une pratique culturelle de l'entourage. Le pica expose l'enfant à des infections et au saturnisme (excès de plomb dans le sang) s'il mange de la peinture au plomb. Ce comportement montre que l'enfant va mal. Il faut rechercher un retard mental, un trouble du spectre de l'autisme, des carences en oligo-éléments, un trouble de l'attachement ou des négligences parentales.
+
+## QCM
+
+###  Parmi les propositions suivantes concernant l’épidémiologie et les circonstances d’apparition de l’anorexie mentale, lesquelles sont exactes ?
+- [x] L’anorexie mentale concerne environ 1 % de la population générale sur la vie entière et touche majoritairement les femmes, avec une proportion d’environ un homme pour neuf femmes.
+- [ ] Elle présente deux pics de survenue caractéristiques : un premier entre 6 et 8 ans lors de l’entrée à l’école primaire, et un second autour de 35 à 40 ans.
+- [x] Elle présente deux pics de survenue caractéristiques : un premier entre 13 et 14 ans au moment de la puberté, et un second entre 18 et 20 ans lors de l’arrivée à l’âge adulte.
+- [ ] Son apparition s’explique principalement par une dysfonction relationnelle majeure au sein de la famille, la mise en évidence d’un conflit parental étant nécessaire pour poser le diagnostic.
+- [x] Cette pathologie apparaît souvent dans des familles de bon niveau socioculturel.
+
+### Quels éléments cliniques sont nécessaires pour poser le diagnostic d’anorexie mentale ? 
+- [ ] L’anorexie, l’amaigrissement et l’aménorrhée.
+- [x] L’anorexie et l’amaigrissement, la présence d’une aménorrhée n’étant pas un critère obligatoire pour retenir ce diagnostic.
+- [ ] L’anorexie et les crises de boulimie avec vomissements provoqués, l’amaigrissement restant inconstant selon la forme clinique observée.
+- [ ] L’amaigrissement et l’aménorrhée secondaire.
+
+### Que désigne la dysmorphophobie observée dans l’anorexie mentale ?
+- [ ] Une insatisfaction esthétique fréquente dans la société actuelle, au cours de laquelle la personne reconnaît objectivement sa maigreur mais souhaite conserver une silhouette très mince par souci de conformité sociale.
+- [x] Un trouble de la perception du corps et un déni de la maigreur, conduisant la personne à ne pas reconnaître normalement la forme de son corps et à se voir trop grosse malgré une maigreur importante.
+- [ ] Une préoccupation anxieuse centrée sur un défaut précis du visage ou de la peau, poussant la personne à éviter le regard des autres tout en conservant une perception objective de sa corpulence globale.
+- [ ] Une conviction délirante d’origine hypocondriaque selon laquelle les organes digestifs sont obstrués ou cessent de fonctionner, expliquant le refus alimentaire en dehors de toute altération de l’image corporelle.
+
+### Quels sont les deux grands types cliniques d’anorexie mentale distingués en pratique clinique ?
+- [ ] Le type précoce, survenant dès la puberté avec un amaigrissement rapide et une aménorrhée, et le type tardif, apparaissant à l’âge adulte avec un ralentissement psychomoteur et des plaintes somatiques digestives.
+- [ ] Le type dépressif, marqué par une perte d’appétit liée à une douleur morale, et le type boulimique pur, caractérisé par des crises d’hyperphagie régulières sans restriction alimentaire ni perte de poids notable.
+- [x] Le type restrictif, marqué par une limitation sévère des apports alimentaires, et le type avec accès hyperphagiques et prise de purgatifs.
+- [ ] Le type sélectif, défini par l’évitement d’aliments selon leur texture ou leur couleur, et le type organique, caractérisé par un refus alimentaire secondaire à des troubles digestifs ou des douleurs abdominales.
+
+### Pourquoi les vomissements répétés représentent-ils un danger vital majeur dans l’anorexie mentale et la boulimie ?
+- [ ] La perte rapide d’eau libre entraîne une élévation marquée du sodium sanguin pouvant provoquer un œdème cérébral, ce qui impose de réaliser une imagerie cérébrale et une glycémie.
+- [x] La perte de protons (ions H+) entraîne un déséquilibre du potassium sanguin pouvant provoquer un arrêt cardiaque.
+- [ ] L’élimination des nutriments absorbés entraîne une chute brutale de la glycémie pouvant provoquer une insuffisance hépatique.
+- [ ] La perte de bicarbonates digestifs entraîne une élévation excessive du potassium sanguin pouvant provoquer une insuffisance rénale.
+
+### Il existe des médicaments permettant de traiter directement l’anorexie mentale.
+- [ ] Vrai
+- [x] Faux
+
+### Quelle proposition décrit exactement les données épidémiologiques de la boulimie ?
+- [ ] Elle concerne environ 1 % de la population générale et présente une prédominance féminine très marquée d’environ neuf filles pour un garçon.
+- [x] Elle concerne environ 1,5 % de la population féminine et touche proportionnellement deux fois plus de garçons que l’anorexie mentale, avec un ratio de trois à quatre filles pour un garçon.
+- [ ] Elle concerne près de 3 à 5 % de la population adulte et affecte presque autant d’hommes que de femmes, avec un ratio proche d’une femme pour un homme en pratique clinique.
+- [ ] Elle concerne environ 1,5 % de la population féminine mais reste nettement plus rare chez les garçons que l’anorexie mentale, avec un ratio estimé à quinze filles pour un garçon.
+
+### Quel médicament est utilisé en complément du suivi psychothérapeutique dans la prise en charge de la boulimie ?
+- [ ] L’olanzapine, un antipsychotique qui permet de stabiliser rapidement le comportement alimentaire et de prévenir les rechutes dès les premières semaines de suivi.
+- [x] La fluoxétine, un antidépresseur qui réduit légèrement l’intensité des crises, leur fréquence et l’impulsivité, sans toutefois permettre de guérir la maladie.
+- [ ] Le diazépam, un anxiolytique prescrit en traitement de fond pour apaiser la culpabilité après les crises et supprimer durablement les conduites purgatives.
+- [ ] Le lithium, un thymorégulateur qui corrige les variations de l’humeur à l’origine des accès hyperphagiques et assure la guérison complète du trouble.
+
+### Parmi les propositions suivantes concernant l’hyperphagie boulimique, lesquelles sont exactes ?
+- [x] Elle se caractérise par des crises alimentaires récurrentes sans conduite de compensation ni de purge, la personne ne cherchant pas à perdre du poids après les accès.
+- [ ] Elle associe des crises alimentaires à des comportements compensatoires réguliers tels que les vomissements provoqués ou le jeûne prolongé afin d’éviter une prise de poids.
+- [x] Comme les autres troubles des conduites alimentaires, elle se rapproche des troubles addictifs en raison de la perte de contrôle observée lors des prises alimentaires.
+- [ ] Elle explique la grande majorité des situations d’obésité en population générale, une alimentation simplement déséquilibrée restant exceptionnelle chez les personnes obèses.
+- [x] Il convient de la rechercher lors du bilan d’une obésité, puisque 30 à 50 % des personnes obèses présentent de véritables crises d’hyperphagie participant à leur prise de poids.
+
+### Quelle proposition caractérise exactement l’anorexie d’opposition, principal diagnostic différentiel de l’anorexie d’inertie chez le jeune enfant ?
+- [ ] Elle traduit une extinction passive de l’appétit dès le premier trimestre de vie, survenant dans un contexte de privation affective sévère et engageant durablement le pronostic vital.
+- [x] Elle correspond à une conduite de refus alimentaire plutôt qu’à une réelle perte d’appétit, survient lors d’un changement comme un sevrage ou un changement de nourrice et évolue favorablement.
+- [ ] Elle résulte le plus souvent d’une intolérance digestive ou d’un reflux gastro-œsophagien apparaissant lors de la diversification alimentaire, nécessitant un bilan somatique et un traitement médicamenteux.
+- [ ] Elle se manifeste par une sélectivité alimentaire persistante liée à une hypersensibilité sensorielle aux textures et aux odeurs, s’inscrivant fréquemment dans un trouble du neurodéveloppement précoce.
+ 
