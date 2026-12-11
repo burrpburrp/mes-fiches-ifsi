@@ -57,7 +57,7 @@ Chez l'adolescent, la dépression se traduit par une tristesse de l'humeur ou, t
 L'adolescent présente aussi une inhibition intellectuelle, des troubles de la concentration et une asthénie (perte d'énergie). Il souffre d'un désintérêt (aboulie) et d'une perte de plaisir (anhédonie). Il est envahi par des cognitions négatives, de l'auto-dévalorisation, de la culpabilité et une pensée unique, figée.
 La maladie prend souvent l'aspect d'une « dépression masquée » avec des signes physiques : troubles de l'appétit (hyporexie, anorexie ou plus rarement hyperphagie), troubles du sommeil, céphalées, douleurs abdominales, dorsalgies et préoccupations hypocondriaques. 
 Il faut toujours rechercher des idées suicidaires et évaluer le risque de passage à l'acte.
-Il faut retenir plusieurs formes cliniques particulières à l'adolescence. L'épisode dépressif majeur  avec symptômes psychotiques correspond à la mélancolie délirante. Elle entraîne des hallucinations intra-psychiques, acoustico-verbales, souvent congruentes à l'humeur (en accord avec la tristesse). Une mélancolie délirante est plus fréquente chez l'adolescent que chez l'adulte
+L'épisode dépressif majeur  avec symptômes psychotiques correspond à la mélancolie délirante. Elle entraîne des hallucinations intra-psychiques, acoustico-verbales, souvent congruentes à l'humeur (en accord avec la tristesse). Une mélancolie délirante est plus fréquente chez l'adolescent que chez l'adulte.
 Une forme rare est le syndrome de Cotard. Le patient refuse de manger parce qu'il pense qu'il existe une discontinuité dans son tube digestif, qu'une partie de celui-ci est pourrie ou a disparu, et qu'il est damné ou condamné à cet état.
 Le ralentissement psychomoteur peut être remplacé par une recherche d'autostimulation à travers l'hyperactivité, l'hypersexualité ou la consommation de toxiques. 
 Il faut également repérer les plaintes somatiques et les passages à l'acte, parfois répétés et cachés.
@@ -105,3 +105,19 @@ Le 3114 est le numéro national de prévention du suicide. Ce service anonyme es
 Le dispositif VigilanS assure la postvention et s'adresse aux patients suicidants qui viennent de faire une TS. Ce système diminue de 38 % le risque de récidive suicidaire dans les 12 mois.  
 Le 119 peut être appelé par tout le monde, y compris par un enfant, lorsqu'un enfant est en danger. 
 Le 3018 est le numéro dédié au harcèlement et au cyberharcèlement, accessible aussi par une application et un chat.  
+
+## QCM
+
+###  Parmi les propositions suivantes concernant les critères diagnostiques d’un épisode dépressif caractérisé, lesquelles sont exactes ?
+- [x] Les manifestations cliniques doivent durer au moins deux semaines, presque toute la journée et presque tous les jours, et comporter au moins une humeur dépressive ou une perte d’intérêt et de plaisir.
+- [ ] Le diagnostic repose sur la présence simultanée de l’humeur dépressive et de l’anhédonie associées à au moins quatre autres signes cliniques, évoluant de manière continue pendant au moins un mois.
+- [x] Le patient doit présenter au moins cinq symptômes parmi une liste de neuf signes cliniques établis, ces manifestations pouvant être rapportées par la personne elle-même ou observées par son entourage.
+- [ ] Les modifications somatiques retenues pour le diagnostic concernent essentiellement une perte de poids et une insomnie, une prise de poids ou une hypersomnie orientant plutôt vers un autre trouble.
+- [x] L’évaluation clinique nécessite de vérifier que les symptômes observés ne sont pas imputables aux effets d’une substance ni à une autre affection médicale avant de retenir ce diagnostic.
+
+### Quelle particularité clinique caractérise l’expression de l’humeur lors d’un épisode dépressif chez l’enfant ?
+- [x] Contrairement à l’adulte, l’humeur dépressive se manifeste fréquemment par une irritabilité marquée et des conduites agressives ou d’opposition, pouvant remplacer la tristesse ou s’y associer.
+- [ ] Comme chez l’adulte, le diagnostic repose essentiellement sur l’expression verbale d’une tristesse profonde.
+- [ ] L’association d’une irritabilité durable et d’une agressivité comportementale traduit habituellement une élévation maniaque de l’humeur avec accélération de la pensée et réduction du besoin de sommeil.
+- [ ] Avant l’adolescence, la souffrance thymique s’exprime essentiellement par des plaintes somatiques isolées et un repli calme, sans modification notable du comportement relationnel envers l’entourage.
+ 
