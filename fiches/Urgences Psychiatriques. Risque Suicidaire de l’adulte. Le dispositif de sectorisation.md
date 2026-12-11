@@ -27,7 +27,7 @@ Il convient d'observer l'humeur, comme une euphorie ou une mélancolie, ainsi qu
 Recueillir l'ensemble de cette symptomatologie lors de l'entretien et de l'examen permet d'orienter l'algorithme diagnostique et d'avoir une idée plus précise du diagnostic.
 ###### Examen clinique médical
 Un examen clinique médical est indispensable pour rechercher systématiquement une étiologie organique (une cause physique). Il faut vérifier la présence de :
-- Signes généraux : la fièvre, les pulsations et le rythme respiratoire 
+- Signes généraux : la fièvre, les pulsations et le rythme respiratoire. 
 - Signes neurologiques. Un examen neurologique rapide est nécessaire pour rechercher les signes d'un traumatisme crânien en évaluant les réflexes ostéotendineux, la sensibilité, la motricité et l'oculomotricité.
 - Signes d'intoxication aiguë, comme des troubles du rythme cardiaque et des troubles respiratoires.
 ###### Examens paracliniques
@@ -68,9 +68,15 @@ Lors de l'évaluation d'une conduite suicidaire, il ne faut ni banaliser le gest
 Il n'existe pas toujours de lien entre la gravité de la situation et le moyen choisi.
 Malgré tous les moyens d'évaluation clinique du risque suicidaire, le passage à l'acte reste un acte impulsif.
 Pour évaluer un patient suicidaire, il faut utiliser la règle RUD : Risque, Urgence et Danger.
-Le premier élément est le risque, qui regroupe plusieurs facteurs. Les facteurs individuels comprennent les antécédents suicidaires personnels et familiaux, un trouble mental (troubles affectifs, troubles de la personnalité, psychose), ainsi que l'abus ou la dépendance à l'alcool ou aux drogues. Une estime de soi faible ou fortement ébranlée, le tempérament (impulsivité, rigidité de la pensée, colère, agressivité) et des problèmes de santé physique affectant la qualité de vie augmentent aussi ce risque. Sur le plan familial, il faut rechercher une histoire de violence ou d'abus physique, psychologique ou sexuel.
-Les événements de vie constituent d'autres facteurs de risque. Il faut repérer un élément déclencheur récent qui met la personne en crise, des difficultés économiques ou un isolement social (réseau social inexistant ou pauvre, problèmes d'intégration). Une séparation ou une perte récente, ainsi que des pertes, des échecs ou des événements humiliants jouent également un rôle. Il faut aussi noter les difficultés de développement (difficultés scolaires ou professionnelles, placement en foyer d'accueil ou détention durant l'enfance ou l'adolescence), les difficultés avec la loi (infractions, délits) et la contagion suite à un suicide récent qui affecte la personne.
+###### Risque
+Le premier élément est le risque, qui regroupe plusieurs facteurs. Les facteurs individuels comprennent les antécédents suicidaires personnels et familiaux, un trouble mental (troubles affectifs, troubles de la personnalité, psychose), ainsi que l'abus ou la dépendance à l'alcool ou aux drogues. 
+Une estime de soi faible ou fortement ébranlée, le tempérament (impulsivité, rigidité de la pensée, colère, agressivité) et des problèmes de santé physique affectant la qualité de vie augmentent aussi ce risque. 
+Sur le plan familial, il faut rechercher une histoire de violence ou d'abus physique, psychologique ou sexuel.
+Les événements de vie constituent d'autres facteurs de risque. Il faut repérer un élément déclencheur récent qui met la personne en crise, des difficultés économiques ou un isolement social (réseau social inexistant ou pauvre, problèmes d'intégration). Une séparation ou une perte récente, ainsi que des pertes, des échecs ou des événements humiliants jouent également un rôle. 
+Il faut aussi noter les difficultés de développement (difficultés scolaires ou professionnelles, placement en foyer d'accueil ou détention durant l'enfance ou l'adolescence), les difficultés avec la loi (infractions, délits) et la contagion suite à un suicide récent qui affecte la personne.
+###### Urgence
 Le deuxième élément est l'urgence. Il faut évaluer quand le patient risque de passer à l'acte, et vérifier si ce geste est imminent, c'est-à-dire possible dans les 48 ou 72 heures.
+###### Danger
 Le troisième élément est le danger. Il s'évalue selon le niveau de souffrance (désespoir, repli sur soi, isolement relationnel, dévalorisation ou culpabilité) et le degré d'intentionnalité (ruminations, plan, scénario). Il faut aussi repérer des éléments d'impulsivité (tension psychique, instabilité comportementale, agitation, antécédent de passage à l'acte) et un éventuel élément précipitant (conflit, échec, rupture, perte). Il est nécessaire de vérifier la présence de moyens létaux (mortels) à disposition, comme des armes ou des médicaments, ainsi que la qualité du soutien de l'entourage proche.
 L'urgence est faible lorsque la personne souffre psychologiquement sans être anormalement troublée. Elle pense au suicide mais n'a pas de scénario précis. Elle désire parler, cherche des solutions à ses problèmes et pense encore à des moyens et à des stratégies pour faire face à la crise. Elle a aussi établi un lien de confiance avec un praticien.
 L'urgence est moyenne lorsque la personne a un équilibre émotionnel fragile et ne voit pas d'autre recours que le suicide pour cesser de souffrir. Elle envisage le suicide avec une intention claire et a prévu un scénario, mais son exécution est reportée. Elle a besoin d'aide et exprime directement ou indirectement son désarroi.
@@ -82,3 +88,19 @@ Un secteur regroupe plusieurs lieux de soins. Le centre médico-psychologique (C
 Le secteur comprend aussi des centres d'accueil thérapeutique à temps partiel. Ils proposent des activités thérapeutiques et occupationnelles. Leur but est la reconstruction de l'autonomie et la réadaptation sociale. 
 Les ateliers thérapeutiques proposent des activités thérapeutiques, par exemple l'ergothérapie (rééducation par l'activité), et des activités occupationnelles, comme des activités artisanales, artistiques ou sportives. Leur but est de favoriser l'exercice d'une activité professionnelle ou sociale.
  
+## QCM
+
+###  Parmi les propositions suivantes concernant l’épidémiologie du suicide et des tentatives de suicide en France, lesquelles sont exactes ?
+- [ ] La tentative de suicide affecte majoritairement des hommes jeunes vivant en milieu rural, qui recourent le plus souvent à des moyens létaux comme la pendaison ou l’utilisation d’une arme à feu.
+- [x] En France, le suicide constitue la neuvième cause de décès toutes populations confondues, mais occupe la deuxième place chez les 15-24 ans et la première place chez les 24-35 ans.
+- [x] La tentative de suicide concerne surtout des femmes de moins de 35 ans, mariées et vivant en milieu urbain, le trouble de la personnalité représentant la pathologie la plus fréquente.
+- [ ] La mortalité par suicide prédomine largement chez les adolescents de moins de 18 ans en milieu urbain, où elle constitue la première cause de décès devant les accidents de la circulation.
+- [x] Le décès par suicide touche principalement des hommes de plus de 60 ans, célibataires, divorcés ou veufs, vivant en milieu rural, et s’associe fréquemment à la dépression, la schizophrénie ou l’alcoolisme.
+
+### Parmi les propositions suivantes concernant l’évaluation des niveaux d’urgence du passage à l’acte suicidaire, lesquelles sont exactes ?
+- [x] L’urgence est jugée faible lorsque la personne pense au suicide sans scénario précis, souhaite parler pour chercher des solutions à ses problèmes et maintient un lien de confiance avec un praticien.
+- [ ] L’urgence est qualifiée de moyenne dès lors que la personne présente des ruminations suicidaires fréquentes et une souffrance psychologique marquée, même en l’absence de scénario précis ou de planification.
+- [x] L’urgence est évaluée comme moyenne lorsque la personne présente un équilibre émotionnel fragile, envisage le suicide selon un scénario prévu mais reporté, et exprime directement ou indirectement son désarroi.
+- [ ] L’urgence est considérée comme élevée principalement lorsque la personne manifeste une agitation intense et exprime ouvertement sa douleur, un calme apparent ou une rationalisation traduisant plutôt une baisse du risque.
+- [x] L’urgence devient élevée lorsque la personne est décidée avec un passage à l’acte prévu dans les prochains jours, se sent très isolée et dispose d’un accès direct à un moyen létal.
+
