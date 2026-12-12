@@ -115,3 +115,28 @@ La radiothérapie et certains médicaments anti-néoplasiques sont contre-indiqu
 La chimiothérapie est interdite au premier trimestre en raison du risque accru de malformations chez le bébé, mais elle peut débuter à partir du deuxième trimestre. 
 Il faut arrêter la chimiothérapie 6 à 9 semaines avant le terme pour éviter une baisse des plaquettes et des globules blancs, qui augmente le risque d'hémorragie lors de l'accouchement. 
 Selon l'état de la patiente à l'hôpital, l'accouchement se fait spontanément par voie basse, par déclenchement ou par césarienne. La chimiothérapie peut être reprise très vite, parfois dès 2 jours après l'accouchement.
+
+## QCM
+
+###  Quels éléments caractérisent les facteurs de risque et de protection du cancer du sein ?
+- [x] Les mutations des gènes BRCA 1 et BRCA 2 ainsi qu’un antécédent d’irradiation thoracique à forte dose dans l’enfance augmentent le risque.
+- [ ] Les traitements hormonaux de la ménopause réduisent le risque de cancer du sein en compensant la chute naturelle des hormones ovariennes.
+- [x] La pilule œstroprogestative augmente le risque et doit être contre-indiquée à vie chez une patiente ayant déjà présenté un cancer du sein.
+- [ ] Les antécédents personnels ou familiaux de cancer de l’ovaire demeurent sans incidence sur le risque mammaire.
+- [x] La nulliparité, le tabac, l’alcool, le surpoids et la sédentarité favorisent la maladie, alors que l’allaitement constitue un facteur protecteur.
+- [ ] Une contraception œstroprogestative peut être reprise après la guérison d’un cancer du sein.
+
+### Quelles affirmations caractérisent les principaux types histologiques du cancer du sein ?
+- [ ] Le carcinome canalaire, aujourd’hui appelé carcinome sans type spécifique, se développe directement dans la glande mammaire plutôt que dans les canaux.
+- [x] Le carcinome canalaire, aujourd’hui appelé carcinome sans type spécifique, représente entre 75 et 85 % des cas de cancer du sein.
+- [x] Le carcinome sans type spécifique prend naissance dans les canaux galactophoriques, qui permettent le passage du lait maternel.
+- [ ] Le carcinome lobulaire infiltrant constitue la forme histologique majoritaire du cancer du sein, avec une fréquence comprise entre 75 et 85 % des cas.
+- [x] Le carcinome lobulaire infiltrant représente 8 à 15 % des cas et se développe au sein de la glande mammaire elle-même.
+- [ ] Les carcinomes épidermoïdes forment la majorité des cancers du sein, en raison de la structure cutanée de la glande mammaire.
+
+### En quelles trois entités histologiques classe-t-on les cancers du sein pour orienter la stratégie thérapeutique ?
+- [ ] Le cancer canalaire infiltrant, le cancer lobulaire infiltrant et le cancer inflammatoire, qui se distinguent par leur localisation dans la glande mammaire.
+- [x] Le cancer RH (récepteurs hormonaux) positif et HER2 (récepteur de croissance cellulaire) négatif, le cancer RH positif et HER2 positif, et le cancer triple négatif.
+- [ ] Le cancer lié au gène BRCA 1 (gène de prédisposition familiale), le cancer lié au gène BRCA 2 (second gène de prédisposition) et le cancer sporadique non héréditaire.
+- [ ] Le cancer avec RE (récepteurs aux œstrogènes) positifs, le cancer avec RP (récepteurs à la progestérone) positifs et le cancer double négatif dépourvu de récepteur hormonal.
+
