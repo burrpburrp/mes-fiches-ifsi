@@ -11,8 +11,8 @@ brouillon: false
 source: Haberstich Mathilde, Docteure Junior, Oncologie médicale TENON, Service du Pr. Joseph Gligoro 09/09/2025
 ---
 Les cancers gynécologiques regroupent tous les cancers de l'appareil reproducteur féminin : 
-- le cancer du corps de l'utérus (appelé cancer de l'endomètre), l
-- e cancer des ovaires, 
+- le cancer du corps de l'utérus (appelé cancer de l'endomètre), 
+- le cancer des ovaires, 
 - le cancer du col de l'utérus, 
 - le cancer du vagin et 
 - le cancer de la vulve. 
@@ -28,7 +28,6 @@ D'autres types histologiques sont plus rares mais souvent plus agressifs, comme 
 Le pronostic du cancer de l'endomètre, comme celui des autres cancers gynécologiques, dépend de trois éléments : le type histologique, l'extension du cancer et l'état général de la patiente. Plus le cancer est localisé, meilleur est le pronostic ; plus il est étendu, moins bon est le pronostic. 
 Dans les cancers gynécologiques, l'extension ne s'évalue pas avec la classification TNM (Tumeur, Nœuds, Métastases), mais avec la classification FIGO (Fédération internationale de gynécologie et d'obstétrique). 
 L'état général de la patiente est très important : si une patiente a un mauvais état général, elle ne peut pas recevoir les traitements efficaces contre le cancer et son pronostic est moins bon.
-
 Le cancer de l'endomètre se manifeste le plus souvent par la réapparition de règles chez une femme ménopausée, ce qu'on appelle des métrorragies. Il peut aussi y avoir des pertes appelées leucorrhées. Parfois, le cancer est découvert par hasard à un stade localisé lors d'une échographie pelvienne faite pour autre chose. À un stade plus avancé, la maladie peut entraîner des douleurs, des troubles urinaires ou digestifs, une altération de l'état général ou de l'ascite. 
 Lors de l'examen clinique, il faut observer le col de l'utérus avec un spéculum. Il est nécessaire de faire un toucher vaginal et rectal pour vérifier si le cancer reste localisé ou s'il s'étend aux paramètres, qui sont des ligaments fixant l'endomètre au niveau du pelvis. 
 Il n'existe pas de marqueurs tumoraux spécifiques pour ce cancer. 
@@ -55,7 +54,7 @@ Pour l'imagerie, il faut faire une échographie pelvienne, une IRM pelvienne et 
 L'échographie pelvienne permet de différencier un cancer d'un simple kyste de l'ovaire, qui est très fréquent. Un kyste normal est petit, bien rond et rempli de liquide, ce qui apparaît tout noir à l'échographie. Pour suspecter un cancer, on observe la taille, les cloisons, les parois, la vascularisation et surtout la présence de végétations, qui sont très typiques. 
 Enfin, il est nécessaire de réaliser une cœlioscopie diagnostique avant de décider de la stratégie thérapeutique. Cet acte chirurgical n'a pas de but thérapeutique. Le scanner et l'IRM évaluent mal le péritoine, alors que les yeux du chirurgien avec une caméra constituent l'examen le plus sensible pour voir l'état exact du péritoine et vérifier l'opérabilité de la patiente.
 L'ovaire contient beaucoup de types de cellules différents, et un cancer peut se développer à partir de chacun d'eux. Au microscope, le cancer des ovaires le plus fréquent est le cancer séreux, qui touche l'épithélium ovarien (le tissu qui entoure l'ovaire). 
-Les autres types histologiques sont des cancers rares qui doivent obligatoirement être traités dans un centre de référence, comme Tenon ou Gustave Roussy en Île-de-France, ou à Lyon. Parmi ces cancers rares, ceux qui touchent les cellules sexuelles concernent des femmes beaucoup plus jeunes, souvent entre 20 et 30 ans. 
+Les autres types histologiques sont des cancers rares qui doivent obligatoirement être traités dans un centre de référence, comme Tenon ou Gustave Roussy en Île-de-France. Parmi ces cancers rares, ceux qui touchent les cellules sexuelles concernent des femmes beaucoup plus jeunes, souvent entre 20 et 30 ans. 
 Il existe aussi une histologie piège : les ovaires peuvent recevoir des métastases d'autres cancers, notamment du cancer du côlon. Ces métastases sont difficiles à voir au scanner et s'appellent des métastases de Krukenberg. 
 Le cancer des ovaires se propage par les séreuses plutôt que par la voie sanguine ou lymphatique comme les autres cancers. Son pronostic dépend des mêmes critères que pour le cancer de l'endomètre : le type histologique (séreux de haut grade, séreux de bas grade, mucineux ou formes rares), l'état général de la patiente et l'extension évaluée avec la classification FIGO (Fédération internationale de gynécologie et d'obstétrique). 
 Il existe un facteur pronostique en plus : la réussite d'une chirurgie complète par le chirurgien. En général, un cancer au stade 4 métastatique n'est pas opérable. Dans les cancers gynécologiques, et surtout dans le cancer de l'ovaire, les métastases au péritoine ne sont pas classées en stade 4 mais en stade 3, car elles sont éventuellement opérables.
@@ -95,3 +94,58 @@ Le cancer du vagin touche aussi la femme âgée, vers 75 ans.
 Son facteur de risque est le papillomavirus. 
 C'est toujours un carcinome épidermoïde. 
 Les facteurs pronostiques sont l'état général, l'extension et la résécabilité. Le traitement repose avant tout sur la chirurgie.
+
+## QCM
+
+### Quelles affirmations caractérisent les types histologiques du cancer de l’endomètre ?
+- [x] L’examen microscopique de l’aspect des cellules permet de définir le type histologique, dont la forme principale est le carcinome endométrioïde.
+- [ ] Le carcinome endométrioïde se découvre le plus souvent à un stade déjà avancé, ce qui explique son évolution rapide et son pronostic défavorable.
+- [x] Le carcinome endométrioïde est propre au cancer de l’endomètre, se trouve lié à l’hyperœstrogénisme et présente habituellement un bon pronostic.
+- [ ] Les formes papillaires et les carcinosarcomes représentent les types histologiques majoritaires du cancer de l’endomètre, avec une évolution lente et peu agressive.
+- [x] Les carcinosarcomes, les formes à cellules claires et les formes papillaires constituent des types histologiques plus rares mais souvent plus agressifs.
+- [ ] Les formes à cellules claires sont principalement favorisées par l’hyperœstrogénisme et partagent avec le carcinome endométrioïde un pronostic favorable dès le diagnostic.
+
+### Quelle classification est utilisée pour évaluer l’extension des cancers gynécologiques ?
+- [ ] La classification TNM.
+- [ ] La classification FIGO.
+- [ ] La classification d’Ann Arbor.
+- [ ] La classification de Bethesda.
+
+### Qu’est-ce que l’hystéroscopie diagnostique dans le bilan d’un cancer de l’endomètre ?
+- [ ] Il s’agit d’un prélèvement réalisé en consultation à l’aide d’un tube fin et souple passé à travers le col utérin, permettant de gratter la muqueuse de l’endomètre à l’aveugle.
+- [ ] Il s’agit d’un examen de dépistage pratiqué en consultation sur la surface visible du col de l’utérus, permettant de recueillir des cellules superficielles sans pénétrer dans la cavité.
+- [x] Il s’agit d’un examen réalisé au bloc opératoire avec un matériel rigide après gonflement de l’utérus au sérum physiologique, permettant de visualiser la cavité et de faire des biopsies ciblées.
+- [ ] Il s’agit d’une technique d’imagerie médicale externe utilisant des ondes électromagnétiques pour mesurer l’épaisseur de la paroi utérine.
+
+### Quelles affirmations caractérisent le cancer des ovaires ?
+- [x] Deuxième cancer gynécologique le plus fréquent en France, il demeure le plus mortel parmi les cancers gynécologiques  en raison de l’absence de test de dépistage et d’une découverte souvent tardive.
+- [ ] Il atteint en moyenne des femmes plus âgées que le cancer de l’endomètre et se développe principalement sous l’influence d’un hyperœstrogénisme prolongé.
+- [x] La prise d’une pilule œstroprogestative, l’allaitement, une ligature des trompes et le fait d’avoir eu plusieurs enfants constituent des facteurs protecteurs.
+- [ ] Dans la majorité des cas, il est lié à un facteur de risque clairement identifié, notamment une infection chronique des voies génitales par un papillomavirus.
+- [x] La mutation du gène BRCA augmente le risque de cancers du sein et des ovaires, justifiant une annexectomie prophylactique vers l’âge de 40 à 45 ans.
+- [ ] Son diagnostic s’effectue habituellement à un stade localisé, ce qui permet le plus souvent une chirurgie conservatrice préservant la fonction ovarienne.
+
+### Quel est le principal marqueur tumoral biologique dans le cadre du cancer des ovaires ?
+- [ ] Le CA 15-3 (Cancer Antigen 15-3).
+- [x] Le CA 125 (Cancer Antigen 125).
+- [ ] Le CA 19-9 (Cancer Antigen 19-9).
+- [ ] L’ACE (Antigène Carcino-Embryonnaire).
+
+### Quel est l’objectif principal de la cœlioscopie diagnostique dans le bilan pré-thérapeutique du cancer des ovaires ?
+- [ ] Réaliser l’ablation chirurgicale complète des deux ovaires dès l’examen initial, afin d’éviter le recours à une seconde intervention thérapeutique plus lourde.
+- [ ] Observer directement l’intérieur de la cavité utérine après gonflement au sérum physiologique, afin d’y effectuer des biopsies ciblées de la muqueuse endométriale.
+- [x] Évaluer directement l’état du péritoine à l’aide d’une caméra et vérifier l’opérabilité de la patiente, car le scanner et l’IRM explorent mal cette zone.
+- [ ] Rechercher des métastases viscérales à distance au niveau des poumons et du foie, afin de remplacer la réalisation d’un scanner thoraco-abdomino-pelvien.
+
+### Quel est le facteur de risque principal du cancer du col utérin ?
+- [ ] Une exposition prolongée à un hyperœstrogénisme.
+- [ ] Une prédisposition génétique liée à une mutation du gène BRCA.
+- [x] Une infection persistante par le papillomavirus humain (HPV).
+- [ ] Une infection chronique par l’herpèsvirus humain 8 (HHV-8).
+
+### Quelles affirmations caractérisent le cancer de la vulve et le cancer du vagin ?
+- [x] Ce sont des cancers rares touchant des femmes âgées, vers 75 ans pour le vagin et 80 ans pour la vulve, qui correspondent au microscope à des carcinomes épidermoïdes.
+- [ ] Ils surviennent principalement sous l’influence d’un hyperœstrogénisme prolongé chez la femme ménopausée et correspondent au microscope à des carcinomes endométrioïdes.
+- [x] Le papillomavirus humain constitue un facteur de risque commun aux deux localisations, tandis que le tabac et le lichen scléreux non traité favorisent aussi le cancer de la vulve.
+- [ ] Ils concernent surtout des femmes jeunes en âge de procréer et bénéficient d’un test de dépistage organisé permettant un diagnostic précoce dès le début des lésions.
+- [ ] Leur extension est évaluée à l’aide de la classification TNM et leur prise en charge repose en première intention sur une chimiothérapie associée à une immunothérapie.
