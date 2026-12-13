@@ -107,3 +107,38 @@ La trachéotomie est un tube placé dans un trou qui fait communiquer l'extérie
 Pour les soins, la situation est très différente entre la trachéostomie et la trachéotomie. En cas de trachéostomie, si le patient retire sa canule, il ne va jamais arrêter de respirer et peut rester sans canule pendant des heures ou des jours, voire ne plus en avoir du tout si l'opération est ancienne. Il ne faut pas paniquer : le patient sait généralement très bien s'en occuper tout seul. Remettre la canule est très simple car il n'y a qu'un seul trou, on ne peut pas se tromper. 
 Pour une trachéotomie, si le patient enlève sa canule, il va finir par avoir beaucoup de mal à respirer au bout de quelques minutes ou quelques heures, selon l'importance de son atteinte et le temps passé depuis la pose. Il est urgent de lui remettre sa canule. Il faut bien allonger le patient, regarder et retrouver le trou de la trachée, et mettre la canule dedans, car il est possible de la mettre à côté. Si le patient a été opéré depuis plusieurs jours ou semaines, le trou est largement ouvert et cela se passe très bien, même si quelques cas sont plus compliqués. 
 Pour l'entretien d'une trachéostomie, il ne faut pas hésiter à sortir toute la canule pour faire les soins. Pour une trachéotomie, si on n'a pas trop l'habitude, il faut enlever la chemise interne (le petit tube à l'intérieur de la canule) et la nettoyer tous les jours, matin et soir. Des bouchons peuvent se former à cet endroit et empêcher le patient de respirer si la canule se bouche. Il ne faut pas se lancer seul pour changer toute la canule si on ne l'a jamais fait, même si dans un service ORL ce soin se fait en totale autonomie.
+
+## QCM
+
+###  Quels éléments caractérisent les principaux facteurs de risque des cancers oto-rhino-laryngologiques ?
+- [x] La consommation de tabac.
+- [ ] La consommation d’alcool.
+- [x] L’association du tabac et de l’alcool.
+- [x] L’infection par le HPV (papillomavirus humain).
+- [ ] L’infection par le HHV-8 (herpèsvirus humain 8).
+- [ ] Le surmenage vocal chronique.
+- [x] Epstein-Barr virus.
+- [x] L’inhalation prolongée de sciure de bois.
+- [x] L'origine géographique.
+
+### Quel est le principal type histologique des cancers oto-rhino-laryngologiques
+- [ ] L’adénocarcinome
+- [x] Le carcinome épidermoïde.
+- [ ] Le carcinome basocellulaire.
+- [ ] Le carcinome indifférencié.
+
+### Qu’est-ce que la panendoscopie des voies aériennes et digestives supérieures dans le bilan d’un cancer oto-rhino-laryngologique ?
+- [ ] Il s’agit d’un examen réalisé en consultation sous anesthésie locale avec un endoscope souple, permettant d’observer les fosses nasales et le larynx.
+- [x] Il s’agit d’un examen réalisé au bloc opératoire sous anesthésie générale avec des tubes rigides, permettant d’inspecter les muqueuses, de palper les tissus profonds et de faire des biopsies.
+- [ ] Il s’agit d’une intervention chirurgicale réalisée au bloc opératoire sous anesthésie générale, permettant de retirer en totalité la tumeur primitive ainsi que les ganglions cervicaux atteints.
+- [ ] Il s’agit d’un examen d’imagerie réalisé avec injection de produit de contraste, permettant de mesurer l’extension ganglionnaire cervicale et de rechercher des métastases viscérales à distance.
+
+### Quelles affirmations distinguent la trachéotomie de la trachéostomie ?
+- [x] La trachéotomie réalise une incision simple de la paroi antérieure de la trachée sans suture à la peau, alors que la trachéostomie suture directement la trachée à la peau.
+- [ ] La trachéotomie crée un orifice cutané épithélialisé qui reste ouvert sans matériel, alors que la trachéostomie nécessite une canule pour éviter la fermeture du conduit.
+- [x] La trachéotomie préserve la liaison anatomique entre le larynx et la trachée, alors que la trachéostomie sépare le plus souvent les voies aériennes supérieures et inférieures.
+- [ ] La trachéotomie correspond à une ouverture de la membrane cricothyroïdienne au-dessus du larynx, alors que la trachéostomie incise les premiers anneaux de la trachée.
+- [x] La trachéotomie utilise une canule pour maintenir mécaniquement le canal ouvert, alors que la trachéostomie forme généralement une stomie terminale après laryngectomie totale.
+- [ ] La trachéotomie désigne un geste réalisé par ponction percutanée au lit du patient, alors que la trachéostomie correspond au même geste pratiqué au bloc opératoire.
+
+ 
