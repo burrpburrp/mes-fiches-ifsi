@@ -14,15 +14,14 @@ source: Xavier BARTHERE, CCU-AH, Oncologie médicale, Hôpital Tenon
 L'œsophage est un organe complexe qui s'étend de la région cervicale à la région abdominale en passant par le thorax. Il se situe juste devant le rachis et a des rapports étroits avec les voies respiratoires (la trachée et les bronches souches), les deux poumons, le cœur et de gros vaisseaux (y compris l'aorte).  
 Cette position rend la chirurgie très complexe, comme pour d'autres organes tel le pancréas. Pour opérer l'œsophage, il est nécessaire de passer parfois par le thorax, parfois par l'abdomen, en tenant compte de tous les organes voisins. 
 En France, le cancer de l'œsophage n'est pas parmi les plus fréquents. Selon la carte épidémiologique mondiale Globocan, il est beaucoup plus fréquent dans d'autres régions, notamment en Asie. 
-En France, ce cancer touche surtout les hommes, à raison de quatre hommes pour une femme, et des sujets plutôt âgés, autour de 67 ans. C'est un cancer grave au pronostic très sombre, comme tous les cancers digestifs. La survie globale d'un cancer se mesure soit tous stades confondus, soit séparément pour les stades localisés et les stades métastatiques. Pour le cancer de l'œsophage, la survie globale à 5 ans, tous stades confondus, est seulement de 10 à 15 %.
-
+En France, ce cancer touche surtout les hommes, à raison de quatre hommes pour une femme, et des sujets plutôt âgés, autour de 67 ans. C'est un cancer grave au pronostic très sombre. La survie globale d'un cancer se mesure soit tous stades confondus, soit séparément pour les stades localisés et les stades métastatiques. Pour le cancer de l'œsophage, la survie globale à 5 ans, tous stades confondus, est seulement de 10 à 15 %.
 Les deux facteurs de risque principaux du cancer de l'œsophage sont le tabac et l'alcool. Cette exposition explique pourquoi les hommes sont plus touchés, à raison de 4 hommes pour une femme, même si cet écart tend à s'égaliser. 
 Il existe d'autres facteurs de risque moins forts : le reflux gastro-œsophagien, l'obésité qui crée du reflux et des hernies hiatales, et la consommation de boissons très chaudes comme les thés et les tisanes. Cette habitude des boissons chaudes explique aussi pourquoi ce cancer est très fréquent en Asie. 
 L'œsophage est un petit tuyau dont la seule fonction est d'amener les aliments de la bouche jusqu'à l'estomac. Les premiers signes de ce cancer sont des blocages alimentaires. Si les patients attendent très longtemps, des signes de tumeurs très avancées apparaissent. Une fistule vers les voies respiratoires peut provoquer de la toux. L'atteinte des nerfs de la voix, qui passent juste à côté de l'œsophage, peut entraîner des troubles de la voix. La compression des voies respiratoires peut causer des difficultés à respirer. Des saignements peuvent aussi survenir, mais ils sont beaucoup plus rares et beaucoup plus tardifs.
 Le scanner permet seulement de suspecter un cancer de l'œsophage, mais pas de poser le diagnostic. Un œsophage sain est quasiment invisible au scanner, avec une paroi que l'on voit à peine. En cas de cancer, le scanner montre un épaississement de l'œsophage. 
 Pour poser le diagnostic, il faut introduire une caméra afin de regarder ce qui se passe et de faire des prélèvements. Il est nécessaire de réaliser une endoscopie œsogastroduodénale. Cet examen montre des remaniements de la muqueuse et parfois une masse qui saigne souvent un peu au contact. Cette masse obstrue parfois partiellement ou complètement le passage de l'endoscope. 
-L'histologie est le début de la carte d'identité du cancer. En oncologie, on a besoin de ces informations précises pour décider du meilleur traitement, car on ne traite pas simplement un cancer de l'œsophage mais un type précis. Il existe deux grands types histologiques de cancers de l'œsophage : les carcinomes épidermoïdes et les adénocarcinomes. Le revêtement normal de l'œsophage est un tissu de revêtement épithélial. Il développe donc des carcinomes épidermoïdes, surtout en haut et au milieu de l'œsophage. Dans le bas de l'œsophage, à cause des boissons chaudes ou du reflux, le revêtement peut se transformer et devenir glandulaire. Comme les adénocarcinomes sont des cancers des glandes, des adénocarcinomes du tiers inférieur de l'œsophage peuvent alors se développer, le plus souvent sur un reflux chronique.
-
+L'histologie est le début de la carte d'identité du cancer. En oncologie, on a besoin de ces informations précises pour décider du meilleur traitement, car on ne traite pas simplement un cancer de l'œsophage mais un type précis. 
+Il existe deux grands types histologiques de cancers de l'œsophage : les carcinomes épidermoïdes et les adénocarcinomes. Le revêtement normal de l'œsophage est un tissu de revêtement épithélial. Il développe donc des carcinomes épidermoïdes, surtout en haut et au milieu de l'œsophage. Dans le bas de l'œsophage, à cause des boissons chaudes ou du reflux, le revêtement peut se transformer et devenir glandulaire. Comme les adénocarcinomes sont des cancers des glandes, des adénocarcinomes du tiers inférieur de l'œsophage peuvent alors se développer, le plus souvent sur un reflux chronique.
 Après le diagnostic d'un cancer de l'œsophage, il faut faire un bilan d'extension pour savoir si la maladie est localisée ou métastatique avant de choisir les traitements. Un simple scanner suffit au début pour évaluer l'extension locorégionale. Par exemple, une grosse tumeur de l'œsophage peut comprimer la trachée en avant : le patient ne mange plus que liquide, il a une dyspnée aux deux temps, il siffle et il est gêné lorsqu'il s'allonge. En cas de compression, on peut poser une prothèse, comme une prothèse trachéale. 
 Il est également nécessaire de faire un TEP (tomographie par émission de positons) scanner. Le scanner simple montre seulement un épaississement de l'œsophage et définit mal le pôle supérieur et le pôle inférieur de la tumeur. Le TEP scanner permet de voir beaucoup mieux ces limites supérieure et inférieure, ce qui est important pour les chirurgiens. 
 En cancérologie, on distingue classiquement quatre stades : le stade 1 pour une toute petite tumeur, le stade 2 pour une tumeur un peu plus grosse, le stade 3 souvent lorsqu'il y a des ganglions et le stade 4 pour le stade métastatique. 
@@ -38,8 +37,8 @@ L'estomac est principalement un réservoir d'une capacité normale de 1 à 1,5 l
 C'est le seul organe du corps humain capable de permettre l'absorption de la vitamine B12 en produisant le facteur intrinsèque. Il est nécessaire de donner une supplémentation en vitamine B12 aux patients qui n'ont plus d'estomac. Les patients qui ont une maladie de l'estomac, comme la maladie de Biermer, ont aussi un problème pour absorber cette vitamine.
 Le cancer de l'estomac touche plutôt les sujets âgés. Sa survie globale est inférieure à 30 % à 5 ans, ce qui est proche de celle du cancer de l'œsophage. Ce cancer se voit beaucoup en Asie et en Amérique du Sud, et de moins en moins dans les pays européens et d'Amérique du Nord.
 Les trois grands facteurs de risque connus à ce jour sont l'alimentation riche en sel, le tabagisme et la bactérie Helicobacter pylori, qui crée une inflammation gastrique et un surcroît d'acidité. Les maladies chroniques qui provoquent une inflammation du tube digestif, comme la maladie de Biermer ou la maladie de Crohn, sont aussi des facteurs de risque. Il faut également savoir évoquer certaines formes génétiques, surtout chez les sujets jeunes ou chez les personnes qui ont des antécédents familiaux particuliers.
-
-Les premiers symptômes à retenir pour le cancer de l'estomac sont les saignements et leur conséquence, l'anémie. Souvent, la tumeur crée une érosion de la muqueuse de l'estomac et forme un ulcère qui saigne plus ou moins fortement. Il peut s'agir d'un saignement à bas bruit pendant des mois, ou d'un saignement très aigu et actif qui se voit très vite. Il existe aussi des signes non spécifiques comme les douleurs, les brûlures, les vomissements, la perte de poids et la perte d'appétit. 
+Les premiers symptômes à retenir pour le cancer de l'estomac sont les saignements et leur conséquence, l'anémie. Souvent, la tumeur crée une érosion de la muqueuse de l'estomac et forme un ulcère qui saigne plus ou moins fortement. Il peut s'agir d'un saignement à bas bruit pendant des mois, ou d'un saignement très aigu et actif qui se voit très vite. 
+Il existe aussi des signes non spécifiques comme les douleurs, les brûlures, les vomissements, la perte de poids et la perte d'appétit. 
 Lorsqu'on observe un saignement digestif chez un patient, il faut savoir le caractériser, car cela aide beaucoup à trouver son origine. Il y a trois types de saignements digestifs : le méléna, les rectorragies et l'hématémèse. Le méléna est l'émission de sang digéré. Les selles sont noires, un peu comme du charbon, et très malodorantes, ce que les patients décrivent en général assez bien. Ce sang digéré indique un saignement qui vient de haut dans le tube digestif. Le sang a eu le temps d'être digéré en passant dans tout le tube digestif. Les rectorragies correspondent à la présence de sang rouge dans les selles. Soit le saignement vient du bas du tube digestif et le sang n'a pas le temps d'être digéré. Soit le saignement vient du haut du tube digestif mais il est très actif : cela saigne tellement que le sang n'a pas le temps d'être digéré et ressort rouge. L'hématémèse est le vomissement de sang rouge. Ce symptôme ne peut venir que d'un saignement digestif haut. On ne peut pas vomir du sang à cause d'un saignement de l'intestin grêle ou du côlon, car le sang sort forcément par le bas.
 Pour diagnostiquer un cancer de l'estomac, il faut réaliser une endoscopie œsogastroduodénale. Cet examen retrouve soit une lésion un peu polypoïde, c'est-à-dire une masse, soit juste un ulcère gastrique. Il est nécessaire de biopsier cet ulcère pour s'assurer qu'il n'y a pas de cellules tumorales dans la paroi. Au scanner, la tumeur se voit peu : on observe seulement un épaississement de la paroi de l'estomac, comme pour l'œsophage. 
 En termes d'histologie, qui constitue la carte d'identité du cancer, il existe un seul grand type : l'adénocarcinome. C'est un cancer des glandes, car l'estomac est recouvert de cellules glandulaires qui produisent les enzymes et les acides. Il s'agit de la même histologie que les cancers du bas œsophage liés au reflux. 
@@ -73,11 +72,9 @@ Pour les patients strictement localisés, il faut opérer puis faire une chimiot
 La chirurgie dépend de la position de la tumeur. Pour un cancer de la tête du pancréas, située près du duodénum, on pratique une DPC (duodénopancréatectomie céphalique). Cette opération retire en monobloc le duodénum et la tête du pancréas. C'est une très grosse chirurgie qui nécessite trois anastomoses, c'est-à-dire trois sutures sur l'intestin grêle : il faut y raccorder les voies biliaires, le canal pancréatique et l'estomac, qui arrivent normalement sur le duodénum. Ces sutures entraînent des risques de complications post-opératoires comme des fistules, un lâchage de suture ou des saignements. La mortalité opératoire de cette intervention est élevée, de 4 à 6 %. 
 Pour un cancer de la queue du pancréas, située loin près de la rate, on réalise une splénopancréatectomie gauche. Cette exérèse retire en monobloc la rate et la partie gauche du pancréas. L'opération est plus simple car on ne touche ni au duodénum, ni aux voies biliaires, ni au canal pancréatique. La mortalité est beaucoup plus faible, de 1 à 3 % quand l'opération est faite dans des centres spécialisés. 
 Pour les patients sans métastase mais dont la tumeur n'est pas strictement localisée, l'objectif est de les rendre opérables, car la chirurgie reste l'un des seuls traitements capables de guérir le patient, contrairement à la chimiothérapie seule. Il faut commencer par une chimiothérapie en espérant que la lésion diminue de taille pour pouvoir confier le patient au chirurgien. Si la lésion ne devient pas opérable, on continue la chimiothérapie à vie tant qu'elle fonctionne, ou on propose le deuxième traitement des cancers localisés, la radiothérapie du pancréas.
-
 Dans le cancer du pancréas, la possibilité d'opérer ne dépend pas de la taille de la tumeur, mais de sa localisation, ce qui est souvent difficile à expliquer aux patients. Un petit cancer de 1 cm collé au tronc cœliaque ne sera jamais opéré. À l'inverse, un gros cancer de 5 cm situé sur la queue du pancréas, loin des veines, des artères, des nerfs et des voies biliaires, s'opère très facilement. Même quand un traitement fait diminuer la taille d'une tumeur, elle reste inopérable si elle est toujours mal placée. 
 Au stade métastatique, la survie est faible parce qu'il existe peu de molécules. On utilise trois protocoles de chimiothérapie que l'on enchaîne : le FOLFIRINOX (acide folinique, fluorouracile, irinotécan et oxaliplatine), la gemcitabine et le paclitaxel. 
 La survie globale médiane est inférieure à 1 an. Les données de la littérature issues des essais cliniques indiquent une survie de 11 mois, alors que ces essais incluent uniquement des patients en très bon état général et sans autre problème de santé. Dans la vie de tous les jours, les patients sont moins en forme et leur survie est souvent inférieure à ces 11 mois.
-
 Le protocole de chimiothérapie le plus fréquent dans les cancers du pancréas et les cancers digestifs est le FOLFIRINOX. Son nom regroupe les quatre molécules qui le composent : FOL pour le folinate de calcium (une vitamine qui potentialise l'effet du fluorouracile), F pour le fluorouracile ou 5-FU (5-fluorouracile), IRIN pour l'irinotécan et OX pour l'oxaliplatine. Le 5-FU est la seule chimiothérapie dont on connaît très bien l'élimination, qui se fait grâce à une enzyme appelée DPD (dihydropyrimidine déshydrogénase). Cette enzyme inactive le 5-FU. En France, il est obligatoire d'évaluer l'activité de la DPD par un dosage de l'uracile avant d'administrer du 5-FU. Moins de 1 % de la population générale présente un déficit complet en DPD : ces patients n'éliminent jamais la chimiothérapie et la majorité meurt de ses effets indésirables, il ne faut donc pas leur administrer ce médicament. Moins de 10 % de la population a un déficit partiel : il faut commencer le traitement à demi-dose ou à 75 % de la dose, surveiller attentivement la tolérance et passer aux doses normales si tout se passe bien. 
 Le 5-FU provoque trois grands effets indésirables. Le syndrome main-pied rend les mains très sèches et très rouges, puis provoque des crevasses et des cornes qui gênent la marche ou l'utilisation des mains sans prévention précoce. 
 La mucite est une inflammation de la bouche avec parfois des aphtes, que l'on peut prévenir et traiter. 
@@ -114,3 +111,89 @@ Les thromboses veineuses et l'embolie pulmonaire sont très fréquentes dans les
 L'occlusion digestive est un autre problème de canalisation très fréquent qui a deux origines. Dans la carcinose péritonéale, le péritoine est malade et enflammé, ce qui bloque la motilité intestinale : le tube digestif ne se contracte plus pour faire avancer les selles et le bol alimentaire ne descend plus. L'occlusion peut aussi venir d'une compression, notamment dans les cancers du pancréas. 
 Face à une carcinose, il faut hydrater les patients, poser une sonde nasogastrique en aspiration et donner certains traitements. Face à une compression, on peut poser une prothèse, comme une prothèse duodénale dans les cancers du pancréas. 
 L'hémorragie est également une complication très fréquente des cancers digestifs.
+
+## QCM
+
+###  Quels sont les facteurs de risque reconnus du cancer de l’œsophage ?
+- [x] La consommation régulière de tabac et d’alcool.
+- [ ] L’exposition professionnelle à l’amiante.
+- [x] Le reflux gastro-œsophagien.
+- [x] L’obésité.
+- [ ] L’inhalation chronique de sciure de bois.
+- [x] La consommation régulière de boissons très chaudes.
+- [ ] L’exposition au radon.
+
+### Quelles affirmations caractérisent les deux principaux types histologiques de cancers de l’œsophage ?
+- [x] Les carcinomes épidermoïdes naissent à partir du revêtement épithélial normal et se situent surtout dans les parties haute et moyenne de l’œsophage.
+- [x] Les adénocarcinomes se développent principalement dans le tiers inférieur de l’œsophage, le plus souvent après une transformation glandulaire sur un reflux chronique.
+- [ ] Les adénocarcinomes proviennent directement du revêtement épithélial normal et se localisent surtout dans la partie haute de l’œsophage.
+- [x] Dans le bas de l’œsophage, une agression répétée peut transformer le revêtement normal en un tissu de nature glandulaire.
+- [ ] Les carcinomes épidermoïdes se développent principalement dans le tiers inférieur de l’œsophage, le plus souvent après une transformation glandulaire.
+
+### Les tumeurs de l’œsophage sont facilement opérables.
+- [ ] Vrai.
+- [ ] Faux.
+
+### Quels sont les facteurs de risque du cancer de l’estomac ?
+- [x] L’infection gastrique par la bactérie Helicobacter pylori.
+- [x] Une alimentation riche en sel.
+- [x] Le tabagisme.
+- [ ] L’infection chronique par le virus de l’hépatite B ou C.
+- [x] La maladie de Biermer.
+- [x] Certaines formes héréditaires.
+- [ ]  La maladie de Crohn.
+- [ ] La consommation fréquente de boissons très chaudes.
+- [ ] La présence chronique de calculs dans la vésicule biliaire.
+
+### Sur le plan histologique, à quel type tumoral correspondent principalement les cancers de l’estomac ?
+- [ ] Au carcinome épidermoïde.
+- [ ] Au lymphome gastrique.
+- [x] À l’adénocarcinome.
+- [ ] Au sarcome stromal.
+
+### Le cancer du pancréas est le cancer digestif le plus grave.
+- [ ] Vrai.
+- [ ] Faux.
+
+### Quels sont les facteurs de risque du cancer du pancréas ?
+- [x] L’âge avancé.
+- [x] Le tabagisme.
+- [x] L'obésité.
+- [ ] Le reflux gastro-œsophagien et la hernie hiatale.
+- [x] La pancréatite chronique.
+- [x] Le diabète de type 2.
+- [ ] La maladie cœliaque.
+- [ ] La rectocolite hémorragique.
+- [x] Les prédispositions génétiques liées au gène BRCA2.
+- [ ] L’infection chronique par le virus de l’hépatite B.
+
+### Un cancer du pancréas est opérable uniquement s'il n'est pas au contact des grosses artères de l'abdomen.
+- [x] Vrai.
+- [ ] Faux.
+
+### Le pancréas est composé de cellules glandulaires, et ses tumeurs sont dans la quasi-totalité des cas des adénocarcinomes. 
+- [x] Vrai.
+- [ ] Faux.
+
+### Le protocole de chimiothérapie le plus fréquent dans les cancers du pancréas et les cancers digestifs est le FOLFIRINOX. 
+- [x] Vrai.
+- [ ] Faux.
+
+### Pourquoi est-il obligatoire en France d’évaluer l’activité de l’enzyme DPD (dihydropyrimidine déshydrogénase) par un dosage de l’uracile avant d’administrer du 5-FU (5-fluorouracile) ?
+- [x] Pour dépister un déficit en DPD empêchant l’inactivation du 5-FU, ce qui expose à une toxicité sévère et impose d’adapter la dose ou d’écarter ce traitement.
+- [ ] Pour vérifier que l’enzyme DPD est présente en quantité suffisante afin d’activer le 5-FU dans les cellules tumorales et d’assurer son efficacité anticancéreuse.
+- [ ] Pour prévenir une réaction allergique immédiate liée à une élimination rénale ralentie du 5-FU, nécessitant une hyperhydratation intraveineuse lors de la perfusion.
+- [ ] Pour repérer une activité excessive de la DPD accélérant l’élimination du 5-FU, ce qui oblige à augmenter fortement la posologie initiale chez certains patients.
+
+### Quelles affirmations caractérisent les différents types de tumeurs cancéreuses du foie ?
+- [x] Les cancers primaires du foie regroupent principalement les carcinomes hépatocellulaires et les cholangiocarcinomes développés aux dépens des voies biliaires.
+- [ ] Les cancers primaires du foie correspondent principalement à des métastases issues de tumeurs digestives ou pulmonaires propagées par le sang.
+- [x] Les carcinomes hépatocellulaires constituent des tumeurs primaires du foie qui surviennent le plus souvent chez les patients atteints de cirrhose.
+- [ ] Les cholangiocarcinomes sont des tumeurs secondaires du foie qui proviennent d’une migration de cellules cancéreuses depuis la vésicule ou l’intestin.
+- [x] Les tumeurs secondaires du foie sont des métastases provenant d’autres organes, cet organe recevant fréquemment des cellules tumorales à distance.
+- [ ] Les tumeurs secondaires du foie naissent directement à partir des hépatocytes sains sous l’effet d’une inflammation chronique des voies biliaires.
+
+### Les hépatites A, D et E donnent seulement des formes aiguës et ne causent pas de cirrhose. 
+- [ ] Vrai.
+- [ ] Faux.
+
