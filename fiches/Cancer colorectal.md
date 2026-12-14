@@ -67,7 +67,7 @@ En cancérologie digestive, l'immunothérapie n'a pas révolutionné les traitem
  
 ## QCM
 
-###  Quelles affirmations décrivent la place épidémiologique du cancer colorectal en France ?
+### Quelles affirmations décrivent la place épidémiologique du cancer colorectal en France ?
 - [x] En nombre de cas diagnostiqués, il représente le troisième cancer le plus fréquent chez l’homme, derrière les cancers de la prostate et du poumon.
 - [ ] En nombre de cas diagnostiqués, il occupe le premier rang des cancers masculins, devant les cancers de la prostate et des voies respiratoires
 - [x] Chez la femme, il constitue le deuxième cancer le plus fréquent en nombre de diagnostics, derrière le cancer du sein et devant le cancer du poumon.
@@ -103,7 +103,7 @@ En cancérologie digestive, l'immunothérapie n'a pas révolutionné les traitem
 - [x] Les syndromes génétiques de prédisposition identifiés, comme le syndrome de Lynch et les polyposes adénomateuses, définissent la catégorie de risque très élevé.
 - [ ] La présence d’hémorroïdes internes chroniques, même accompagnées de saignements occasionnels, classe le patient dans la catégorie de risque élevé.
 
-###  En France, un dépistage organisé du cancer colorectal par test FIT est proposé tous les deux ans, de 50 à 75 ans, aux personnes asymptomatiques sans facteurs de risque particuliers.
+### En France, un dépistage organisé du cancer colorectal par test FIT est proposé tous les deux ans, de 50 à 75 ans, aux personnes asymptomatiques sans facteurs de risque particuliers.
 - [x] Vrai.
 - [ ] Faux.
 
